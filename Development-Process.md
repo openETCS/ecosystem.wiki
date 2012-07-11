@@ -16,20 +16,21 @@ Development Process outlines the lifecycle and processes required of all openETC
 The following describes the guiding principles used in developing this Development Process.
 ### 2.1 Open Source Rules of Engagement
 
-Open - openETCS is open and provides the same opportunity to all. Everyone participates with the same rules; there are no rules to exclude any potential contributors which include, of course, direct competitors in the marketplace.
-Transparent - Project discussions, minutes, deliberations, project plans, plans for new features, and other artifacts are open, public, and easily accessible.
-Meritocracy - openETCS is a meritocracy. The more you contribute the more responsibility you will earn. Leadership roles in openETCS are also merit-based and earned by peer acclaim.
+* Open - openETCS is open and provides the same opportunity to all. Everyone participates with the same rules; there are no rules to exclude any potential contributors which include, of course, direct competitors in the marketplace.
+* Transparent - Project discussions, minutes, deliberations, project plans, plans for new features, and other artifacts are open, public, and easily accessible.
+* Meritocracy - openETCS is a meritocracy. The more you contribute the more responsibility you will earn. Leadership roles in openETCS are also merit-based and earned by peer acclaim.
 
 ### 2.2 openETCS Ecosystem
 
-openETCS as a brand is the sum of its parts (all of the Projects), and Projects should strive for the highest possible quality in extensible frameworks, exemplary tools, transparent processes, and project openness.
+openETCS is the sum of its parts (all of the Projects), and Projects should strive for the highest possible quality in documents, extensible frameworks, exemplary tools, transparent processes, and project openness.
 
-The Eclipse Foundation has the responsibility to ...cultivate...an ecosystem of complementary products, capabilities, and services.... It is therefore a key principle that the Eclipse Development Process ensures that the projects are managed for the benefit of both the open source community and the ecosystem members. To this end, all Eclipse projects are required to:
-communicate their project plans and plans for new features (major and minor) in a timely, open and transparent manner;
-create platform quality frameworks capable of supporting the building of commercial grade products on top of them; and
-ship extensible, exemplary tools which help enable a broad community of users
+It is the responsibility of the project participants to ...cultivate...an ecosystem of complementary products, capabilities, and services.... It is therefore a key principle that the Eclipse Development Process ensures that the projects are managed for the benefit of both the open source community and the ecosystem members. To this end, all openETCS projects are required to:
+* communicate their project plans and plans for new features (major and minor) in a timely, open and transparent manner;
+* create high-quality and understandable documents, which follow standards and common vocabulary 
+* create platform quality frameworks capable of supporting the building of commercial grade products on top of them; and
+* ship extensible, exemplary tools which help enable a broad community of users
 
-2.3 Three Communities
+### 2.3 Three Communities
 
 Essential to the Purposes of the Eclipse Foundation is the development of three inter-related communities around each Project:
 
