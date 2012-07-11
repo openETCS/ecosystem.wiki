@@ -87,7 +87,7 @@ Projects are the unit entity for:
 * Community Awareness
 
 
-4.1 Committers
+## 4.1 Committers
 
 Each project has exactly one set of committers. Each Project's set of Committers is distinct from that of any other Project, including Sub-Projects or parent Projects. All Project Committers have equal rights and responsibilities within the Project. Partitioning of responsibility within a Project is managed using social convention. A Project may, for example, divide itself into logical partitions of functionality; it is social convention that prevents Committers from one logical partition from doing inappropriate work in another. If finer-grained management of committer responsibilities is required, a project should consider partitioning (via a Restructuring Review) into two or more Sub-Projects.
 
@@ -95,19 +95,21 @@ The Committers of a project have the exclusive right to elect new Committers to 
 
 There is no roll-up of Committers: the set of Committers on a Project is exactly that set of people who have been explicitly elected into that role for the project (i.e. being a committer on a sub-project does not give you any automatic rights on the "parent" project).
 
-In practical terms, each Project has a single Unix group of its Committers that provides write-access to the Project's resources. Pictorially below, we see that a Project, in addition to the various resources and Committers it has, can also have zero or more Sub-Projects. Each of these Sub-Projects has its own distinct set of Committers and resources.
-4.2 Code and Releases
+In practical terms, each Project has a single group of its Committers that provides write-access to the Project's resources. Pictorially below, we see that a Project, in addition to the various resources and Committers it has, can also have zero or more Sub-Projects. Each of these Sub-Projects has its own distinct set of Committers and resources.
+
+## 4.2 Resources and Releases
 
 Each Project owns and maintains a collection of resources.
 
-Resources may include source code, a project website, space on the downloads server, access to build resources, and other services provided by the Eclipse Foundation infrastructure. The exact infrastructure provided by the Eclipse Foundation varies over time and is defined outside this process document.
+Resources may include documents, specifications, models, requirements, source code, a project website, space on the downloads server, access to build resources, and other services provided by the openETCS infrastructure. The exact infrastructure used by openETCS  varies over time and is defined outside this process document.
 
 A project is not strictly required to make use of all the resources made available; a project might, for example, opt to not maintain a source code repository. Such a Project might operate as an organizational unit, or container, for several Sub-Projects. Similarly, a Project might opt to provide a consolidated website, build and/or download site for its Sub-Projects (the Sub-Projects would then not require those resources for themselves).
 
-Each Project has a single Bugzilla component for its bugs.
+Each Project has a single task tracker for its open tasks, issues or bug reports.
 
 Any Project in the Mature Phase may make a Release. A Project in the Incubation Phase with two Mentors may make a pre-1.0 Release. A Release may include the code from any subset of the Project's descendants.
-4.3 IP Records
+
+## 4.3 IP Records
 
 A Project at any level may receive IP clearance for contributions and third-party libraries. IP approval will often include the same approval for all descendant Projects. However, IP clearance will only be granted at the most appropriate technical level.
 4.4 Community Awareness
