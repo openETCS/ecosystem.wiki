@@ -130,24 +130,25 @@ The Scope of a Sub-Project is defined by the initial project proposal as reviewe
 
 There are two different types of Project leadership at openETCS: The Project Management Committee (PMC) and Project Leads. Both forms of leadership are required to:
 
-    ensure that their Project is operating effectively by guiding the overall direction and by removing obstacles, solving problems, and resolving conflicts;
-    operate using open source rules of engagement: meritocracy, transparency, and open participation; and
-    ensure that the Project and its Sub-Projects (if any) conform to the Eclipse Foundation IP Policy and Procedures.
+* ensure that their Project is operating effectively by guiding the overall direction and by removing obstacles, solving problems, and resolving conflicts;
+* operate using open source rules of engagement: meritocracy, transparency, and open participation; and ensure that the Project and its Sub-Projects (if any) conform to the openETCS IP Policy and Procedures.
 
 The leadership for a Project is composed of the Project's Project Lead(s), the leadership of the parent Project (if any) and the PMC Leads and PMC Members for the Top-Level Project.
-4.6.1 Project Management Committee (PMC)
 
-Top-level projects are managed by a Project Management Committee (PMC). A PMC has one or more PMC Leads and zero or more PMC Members. Together the PMC provides oversight and overall leadership for the projects that fall under their top-level project. The PMC as a whole, and the PMC Leads in particular, are ultimately responsible for ensuring that the Eclipse Development Process is understood and followed by their projects. The PMC is additionally responsible for maintaining the top-level project's charter.
+#### 4.5.1 Project Management Committee (PMC)
 
-PMC Leads are approved by the Board; PMC members are elected by the existing PMC Leads and Members, and approved by the EMO(ED).
-4.6.2 Project Lead
+Top-level projects are managed by a Project Management Committee (PMC). A PMC has one or more PMC Leads and zero or more PMC Members. Together the PMC provides oversight and overall leadership for the projects that fall under their top-level project. The PMC as a whole, and the PMC Leads in particular, are ultimately responsible for ensuring that the openETCS Development Process is understood and followed by their projects. The PMC is additionally responsible for maintaining the top-level project's charter.
 
-Eclipse Projects are managed by one or more Project Leads. Project Leads are responsible for ensuring that their Project's Committers are following the Eclipse Development Process, and that the project is engaging in the right sorts of activities to develop vibrant communities of users, adopters, and contributors. The initial project leadership is appointed and approved in the creation review. Subsequently, additional Project Leads must be elected by the project's Committers and approved by the Project's PMC and the EMO(ED).
+**PMC Leads are approved by the Board; PMC members are elected by the existing PMC Leads and Members, and approved by the EMO(ED).**
+
+#### 4.5.2 Project Lead
+
+openETCS Projects are managed by one or more Project Leads. Project Leads are responsible for ensuring that their Project's Committers are following the openETCS Development Process, and that the project is engaging in the right sorts of activities to develop vibrant communities of users, adopters, and contributors. The initial project leadership is appointed and approved in the creation review. Subsequently, additional Project Leads must be elected by the project's Committers and approved by the Project's PMC.
 
 In the unlikely event that a member of the Project leadership becomes disruptive to the process or ceases to contribute for an extended period, the member may be removed by the unanimous vote of the remaining Project Leads (if there are at least two other Project Leads), or unanimous vote of the Project's PMC.
 
 In exceptional situations, such as projects with zero active committers or projects with disruptive Committers and no effective Project Leads, the Project Leadership Chain has the authority to make changes (add, remove) to the set of committers and/or Project Leads of that project.
-4.7 Committers and Contributors
+### 4.6 Committers and Contributors
 
 Each Project has a Development Team, led by the Project Leaders. The Development Team is composed of Committers and Contributors. Contributors are individuals who contribute code, fixes, tests, documentation, or other work that is part of the Project. Committers have write access to the Project's resources (source code repository, bug tracking system, website, build server, downloads, etc.) and are expected to influence the Project's development.
 See guidelines and checklists for electing a new committer.
