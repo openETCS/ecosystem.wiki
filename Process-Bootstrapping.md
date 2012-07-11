@@ -1,0 +1,1 @@
+How do we initially set up the process, Infrastuctre project already there, PMC filled with WP and task leaders
