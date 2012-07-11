@@ -1,22 +1,20 @@
-## Purpose
+## 1. Purpose
 
-This document describes the Development Process for the Eclipse Foundation. In particular, it describes how the Membership at Large, the Board of Directors, other constituents of the Ecosystem, and the Eclipse Management Organization (EMO) lead, influence, and collaborate with Eclipse Projects to achieve these Eclipse purposes:
+This document describes the Development Process for the openETCS project. In particular, it describes how participants influence, and collaborate with Projects to achieve these openETCS purposes:
 
-    The Eclipse technology is a vendor-neutral, open development platform supplying frameworks and exemplary, extensible tools (the 'Eclipse Platform'). Eclipse Platform tools are exemplary in that they verify the utility of the Eclipse frameworks, illustrate the appropriate use of those frameworks, and support the development and maintenance of the Eclipse Platform itself; Eclipse Platform tools are extensible in that their functionality is accessible via documented programmatic interfaces. The purpose of Eclipse Foundation Inc., is to advance the creation, evolution, promotion, and support of the Eclipse Platform and to cultivate both an open source community and an ecosystem of complementary products, capabilities, and services. 
+The openETCS project is a vendor-neutral, open development project supplying methods, methodologies, tools, frameworks, specifications and implementations of ETCS onboard units. openETCS software are extensible in that their functionality is accessible via documented programmatic interfaces. The purpose of the openETCS project, is to advance the creation, evolution, promotion, and support of work products realted to openETCS and to cultivate both an open source community and an ecosystem of complementary products, capabilities, and services. 
 
-Explanatory comments, guidelines, and checklists - as well as additional requirements added by the EMO per section 3 - are noted in yellow boxes.
 
 This document has the following sections:
+Principles outlines the basic principles upon which the development process is based.
+Requirements describes the requirements that the open ETCS community has for its development process.
+Structure and Organization specifies the structure and organization of the projects and project community at openETCS.
+Development Process outlines the lifecycle and processes required of all openETCS projects.
 
-    Principles outlines the basic principles upon which the development process is based.
-    Requirements describes the requirements that the Eclipse community has for its development process.
-    Structure and Organization specifies the structure and organization of the projects and project community at Eclipse.
-    Development Process outlines the lifecycle and processes required of all Eclipse projects.
-
-2. Principles
+## 2. Principles
 
 The following describes the guiding principles used in developing this Development Process.
-2.1 Open Source Rules of Engagement
+### 2.1 Open Source Rules of Engagement
 
     Open - Eclipse is open to all; Eclipse provides the same opportunity to all. Everyone participates with the same rules; there are no rules to exclude any potential contributors which include, of course, direct competitors in the marketplace.
     Transparent - Project discussions, minutes, deliberations, project plans, plans for new features, and other artifacts are open, public, and easily accessible.
