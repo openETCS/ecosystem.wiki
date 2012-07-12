@@ -194,69 +194,69 @@ All projects are required to report their status at least quarterly using the ec
 Projects must provide advanced notification of upcoming features and frameworks via their Project Plan.
 ### 6.1 Mentors
 
-New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release code as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council. The Mentors (including name, affiliation, and current Eclipse projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
-6.2 Project Lifecycle
+New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
+### 6.2 Project Lifecycle
 
 Projects go through six distinct phases. The transitions from phase to phase are open and transparent public reviews.
-6.2.1 Pre-proposal
+
+#### 6.2.1 Pre-proposal
 See guidelines and checklists about writing a proposal.
 
 An individual or group of individuals declares their interest in, and rationale for, establishing a project. The EMO will assist such groups in the preparation of a project Proposal.
+The Pre-proposal phase ends when the Proposal is published by ecosystem team and announced to the membership by the ecosystem team.
 
-    The Pre-proposal phase ends when the Proposal is published by EMO and announced to the membership by the EMO.
-
-6.2.2 Proposal
+#### 6.2.2 Proposal
 See guidelines and checklists about gathering support for a proposal.
 
 The proposers, in conjunction with the destination PMC and the community, collaborate in public to enhance, refine, and clarify the proposal. Mentors (if necessary) for the project must be identified during this phase.
 
-    The Proposal phase ends with a Creation Review, or withdrawal.
-    The Proposal may be withdrawn by the proposers.
-    The EMO(ED) will withdraw a proposal that has been inactive for more than six months.
+* The Proposal phase ends with a Creation Review, or withdrawal.
+* The Proposal may be withdrawn by the proposers.
+* The ecosystem team will withdraw a proposal that has been inactive for more than six months.
 
-6.2.3 Incubation
+#### 6.2.3 Incubation
 See guidelines and checklists about incubation.
 
 After the project has been created, the purpose of the incubation phase is to establish a fully-functioning open-source project. In this context, incubation is about developing the process, the community, and the technology. Incubation is a phase rather than a place: new projects may be incubated under any existing Project.
 
-    The Incubation phase may continue with a Continuation Review or a Release Review.
-    Top-Level Projects cannot be incubated and can only be created from one or more existing Mature-phase Projects.
-    The Incubation phase ends with a Graduation Review or a Termination Review.
-    Designated Incubator Projects may remain perpetually in the Incubation phase; no reviews are required.
+* The Incubation phase may continue with a Continuation Review or a Release Review.
+* Top-Level Projects cannot be incubated and can only be created from one or more existing Mature-phase Projects.
+* The Incubation phase ends with a Graduation Review or a Termination Review.
+* Designated Incubator Projects may remain perpetually in the Incubation phase; no reviews are required.
 
-Many Eclipse Projects are proposed and initiated by individuals with extensive and successful software development experience. This document attempts to define a process that is sufficiently flexible to learn from all its participants. At the same time, however, the Incubation phase is useful for new Projects to learn the community-defined Eclipse-centric open source processes.
+Many Projects are proposed and initiated by individuals with extensive and successful software development experience. This document attempts to define a process that is sufficiently flexible to learn from all its participants. At the same time, however, the Incubation phase is useful for new Projects to learn the community-defined open source processes.
 See guidelines and checklists for utilizing the Parallel IP process.
 
 Only projects that are properly identified as being in the incubation phase (including designated Incubator Projects) may use the Parallel IP process to reduce IP clearance process for new contributions.
-6.2.4 Mature
+#### 6.2.4 Mature
 See guidelines and checklists about the mature phase.
 
-The project team has demonstrated that they are an open-source project with an open and transparent process; an actively involved and growing community; and Eclipse Quality technology. The project is now a mature member of the Eclipse Community. Major releases continue to go through Release Reviews.
+The project team has demonstrated that they are an open-source project with an open and transparent process; an actively involved and growing community; and Quality work products. The project is now a mature member of the openETCS Community. Major releases continue to go through Release Reviews.
 
-    Mature phase projects have Releases through Release Reviews.
-    A Mature Project may be promoted to a Top-Level Project through a Promotion Review.
-    A Mature Project that does not participate in a Release in given year may continue through a Continuation Review.
-    Inactive Mature phase projects may be archived through a Termination Review.
+* Mature phase projects have Releases through Release Reviews.
+* A Mature Project may be promoted to a Top-Level Project through a Promotion Review.
+* A Mature Project that does not participate in a Release in given year may continue through a Continuation Review.
+* Inactive Mature phase projects may be archived through a Termination Review.
 
-6.2.5 Top-Level
+#### 6.2.5 Top-Level
 See guidelines and checklists about being a top-level project.
 
-Projects that have demonstrated the characteristics of a Top-Level Project (e.g., consistent leadership in a technical area and the recruitment of a wider developer community) can be promoted to Top-Level Project status. This promotion occurs through a Promotion Review. Upon the successful completion of a Promotion Review, the EMO(ED) may recommend that the project be promoted to the Board of Directors and ask that its Charter be reviewed and approved.
-6.2.6 Archived
+Projects that have demonstrated the characteristics of a Top-Level Project (e.g., consistent leadership in a technical area and the recruitment of a wider developer community) can be promoted to Top-Level Project status. This promotion occurs through a Promotion Review.
+#### 6.2.6 Archived
 See guidelines and checklists for archiving projects.
 
 Projects that become inactive, either through dwindling resources or by reaching their natural conclusion, are archived. Projects can reach their natural conclusion in a number of ways: for example, a project might become so popular that it is absorbed into one of the other major frameworks. Projects are moved to Archived status through a Termination Review.
 
 If there is sufficient community interest in reactivating an Archived Project, the Project will start again with Creation Review. As there must be good reasons to have moved a Project to the Archives, the Creation Review provides a sufficiently high bar to prove that those reasons are no longer valid.
-6.3 Reviews
+## 6.3 Reviews
 
-The Eclipse Development Process is predicated on open and transparent behavior. All major changes to Eclipse projects must be announced and reviewed by the membership-at-large. Major changes include the Project Phase transitions as well as the introduction or exclusion of significant new technology or capability. It is a clear requirement of this document that members who are monitoring the appropriate media channels (e.g., mailing lists or RSS feeds) not be surprised by the post-facto actions of the Projects.
+The openETCS Development Process is predicated on open and transparent behavior. All major changes to projects must be announced and reviewed by the membership-at-large. Major changes include the Project Phase transitions as well as the introduction or exclusion of significant new technology or capability. It is a clear requirement of this document that members who are monitoring the appropriate media channels (e.g., mailing lists or RSS feeds) not be surprised by the post-facto actions of the Projects.
 
 All Projects are required to participate in at least one Review per year.
 
-For each Review, the project leadership prepares documentation for, and receives feedback from, the Eclipse membership.
+For each Review, the project leadership prepares documentation for, and receives feedback from, the community.
 
-A Review is a fairly comprehensive process. Gathering the material for a Review and preparing the documentation is a non-trivial effort, but the introspection offered by this exercise is useful for the Project and results are very useful for the entire Eclipse community. In addition, Reviews have a specific relationship to the requirements of the Eclipse IP Policy.
+A Review is a fairly comprehensive process. Gathering the material for a Review and preparing the documentation is a non-trivial effort, but the introspection offered by this exercise is useful for the Project and results are very useful for the entire community. In addition, Reviews have a specific relationship to the requirements of the IP Policy.
 
 All Reviews have the same general process:
 
