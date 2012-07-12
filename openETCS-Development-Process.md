@@ -199,6 +199,8 @@ New Proposals that intend to do a Release are required to have at least two Ment
 
 Projects go through six distinct phases. The transitions from phase to phase are open and transparent public reviews.
 
+
+
 #### 6.2.1 Pre-proposal
 See guidelines and checklists about writing a proposal.
 
