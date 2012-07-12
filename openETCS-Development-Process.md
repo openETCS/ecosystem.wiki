@@ -197,6 +197,7 @@ Projects must provide advanced notification of upcoming features and frameworks 
 New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
 ### 6.2 Project Lifecycle
 
+
 Projects go through six distinct phases. The transitions from phase to phase are open and transparent public reviews.
 
 
