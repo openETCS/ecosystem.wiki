@@ -1,3 +1,4 @@
+[Image](Development-process-small.gif)
 ## 1. Purpose
 
 This document describes the Development Process for the openETCS project. In particular, it describes how participants influence, and collaborate with Projects to achieve these openETCS purposes. The process follows the template of the  Eclipse development process, including minor adaptations.
