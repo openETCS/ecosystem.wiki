@@ -1,4 +1,3 @@
-[[/images/Development-process-small.gif]]
 ## 1. Purpose
 
 This document describes the Development Process for the openETCS project. In particular, it describes how participants influence, and collaborate with Projects to achieve these openETCS purposes. The process follows the template of the  Eclipse development process, including minor adaptations.
@@ -201,7 +200,7 @@ New Proposals that intend to do a Release are required to have at least two Ment
 
 Projects go through six distinct phases. The transitions from phase to phase are open and transparent public reviews.
 
-
+[[/images/Development-process-small.gif]]
 
 #### 6.2.1 Pre-proposal
 See guidelines and checklists about writing a proposal.
