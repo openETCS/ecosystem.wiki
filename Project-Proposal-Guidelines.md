@@ -33,13 +33,14 @@ The Proposal includes:
 * Well-defined Scope. What is in-scope? What is out-of-scope? The scope should allow for some flexibility, but still provide well-defined boundaries for the project.
 * The fit with openETCS. How does this project fit with the other openETCS projects? Does it build on top of other projects? What are the dependencies? Does it overlap with existing projects? Why are the needs this project meets are not met by existing openETCS projects?
 * Why openETCS? The proposal should provide some discussion of why openETCS is the right place for the project to live. What do you expect to gain by having your project at openETCS? What value does the project provide to the openETCS community and eco-system?
-* Resources committed. openETCSis a place for active projects, not a place for dumping unwanted code or document. openETCS projects involve substantial on-going development activity. Thus proposals should be convincing about the resources that are being brought to the project in addition to any initial code contribution. The proposal should include a list of interested and committed persons and companies and their affiliations, but should not include corporate or group logos.
+* Resources committed. openETCS is a place for active projects, not a place for dumping unwanted code or document. openETCS projects involve substantial on-going development activity. Thus proposals should be convincing about the resources that are being brought to the project in addition to any initial code contribution. The proposal should include a list of interested and committed persons and companies and their affiliations, but should not include corporate or group logos.
 * Vendor neutral. openETCSis place for vendor neutral projects which includes being operating system agnostic. If, as is usually the case, the proposal is coming from a single company, the proposal should explain how the resulting project will be vendor neutral. Similarly, the proposal should explain away any operating system dependencies. 
 
 ## Previous Proposals to Emulate
 
-Past proposals are available from the archived proposals page. Four good examples to emulate are: Mylar, DLTK, Modeling, and DSDP.
-Proposal File Format and Submission
+Past proposals are available at the [] proposals page.
+
+## Proposal File Format and Submission
 
 The proposal itself is a static HTML page (with a small fragment of PHP) using the standard Eclipse Proposal CSS style sheet (please use the template we provide). This template is heavily annotated with information and help; we suggest that you start there. Further, this document has been evolved to the point where it includes sufficient information to also serve as a Creation Review document.
 
