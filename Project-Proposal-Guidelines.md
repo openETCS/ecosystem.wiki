@@ -38,7 +38,7 @@ The Proposal includes:
 
 ## Previous Proposals to Emulate
 
-Past proposals are available at the [] proposals page.
+Past proposals are available at the [proposals page.][Project-Proposals]
 
 ## Proposal File Format and Submission
 
