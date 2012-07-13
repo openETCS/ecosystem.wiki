@@ -59,10 +59,7 @@ After the ecosystem project receives and agrees the proposal is ready to post, t
 
 We are notifying the openECTS community of the intent of Person P (Company Q) to propose the XYZ Project as a incubator.
 
-A brief description of the project is below. A draft project proposal has been posted on
- http://www.github/***
-------------------------------------------------------------------------
-
+A brief description of the project is below. A draft project proposal has been posted here (link)
 * The EP sends you an email reminding you to read and implement the Guidelines for the Proposal Phase 
 
 ## Legal Paperwork to Start Now
