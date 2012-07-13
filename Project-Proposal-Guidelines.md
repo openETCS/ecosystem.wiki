@@ -43,7 +43,7 @@ Past proposals are available at the [proposals page](Project-Proposals).
 
 ## Proposal File Format and Submission
 
-The proposal itself is a github wiki page [(please use this template we provide)](). This template is annotated with information and help; we suggest that you start there.
+The proposal itself is a github wiki page [(please use this template we provide)](Project-Proposal-Template). This template is annotated with information and help; we suggest that you start there.
 Proposals must be emailed to openetcs-wp3a-ecosystem@googlegroups.com.
 ## Mentors
 
