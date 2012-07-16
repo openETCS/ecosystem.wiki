@@ -73,7 +73,7 @@ A Project is the main operational unit at openETCS. Specifically, all open sourc
 
 openETCS Projects are organized hierarchically. A special type of Project, Top-Level Projects, sit at the top of the hierarchy. Each Top-Level Project contains one or more Projects. Each Project may itself contain zero or more Projects. A Project that has one or more Projects is said to be the "parent" of those Projects. A Project that has a parent is oftentimes referred to as a Sub-Project. The term Project refers to either a Top-Level Project or a Sub-Project. Projects may be referred to as Sub-Projects or Components, but the choice of common name does not change the characteristics of the Project.
 
-
+[[/images/projectstructure.png]]
 
 Note: In the document "bootstrapping" we set up an initial structure of projects.
 
