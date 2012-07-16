@@ -1,4 +1,4 @@
-An individual or group of individuals declares their interest in, and rationale for, establishing a project. The ecosystem project will assist such groups in the preparation of a project Proposal.
+An individual or group of individuals declares their interest in, and rationale for, establishing a project. The Mentoring Board as well as the ecosystem project will assist such groups in the preparation of a project Proposal.
 
 The Pre-proposal phase ends when the Proposal is published by the ecosystem project and announced to the openETCS project partners. 
 
@@ -49,7 +49,8 @@ Proposals must be emailed to openetcs-wp3a-ecosystem@googlegroups.com.
 
 New projects (i.e., incubating projects) at openETCS require the supervision of at least two Mentors. The proposal can be posted prior to selecting mentors, but it cannot have a Creation Review without mentors. Thus it behooves the proposers to begin finding mentors as early as possible.
 
-Mentors are members of the Architecture Council, i.e. all WP leaders, all task leaders and all project leads.
+Mentors are members of the Architecture Council and the Mentoring Board, i.e. all WP leaders, all task leaders and all project leads.
+
 ## Posting and Declaration
 
 After the ecosystem project receives and agrees the proposal is ready to post, the following steps are taken:
