@@ -95,7 +95,7 @@ Projects are the unit entity for:
 * Community Awareness
 
 
-## 4.1 Committers
+### 4.1 Committers
 
 Each project has exactly one set of committers. Each Project's set of Committers is distinct from that of any other Project, including Sub-Projects or parent Projects. All Project Committers have equal rights and responsibilities within the Project. Partitioning of responsibility within a Project is managed using social convention. A Project may, for example, divide itself into logical partitions of functionality; it is social convention that prevents Committers from one logical partition from doing inappropriate work in another. If finer-grained management of committer responsibilities is required, a project should consider partitioning (via a Restructuring Review) into two or more Sub-Projects.
 
@@ -105,7 +105,7 @@ There is no roll-up of Committers: the set of Committers on a Project is exactly
 
 In practical terms, each Project has a single group of its Committers that provides write-access to the Project's resources. Pictorially below, we see that a Project, in addition to the various resources and Committers it has, can also have zero or more Sub-Projects. Each of these Sub-Projects has its own distinct set of Committers and resources.
 
-## 4.2 Resources and Releases
+### 4.2 Resources and Releases
 
 Each Project owns and maintains a collection of resources.
 
@@ -127,7 +127,7 @@ Any Project in the Incubation Phase must correctly identify its website and Rele
 
 ### 4.4 Scope
 
-Each Top-Level Project has a Charter which describes the purpose, Scope, and operational rules for the Top-Level Project. The Charter should refer to, and describe any refinements to, the provisions of this Development Process. The architecture council approves the Charter of each Top-Level Project, if it divers from this process.
+Each Top-Level Project has a Charter which describes the purpose, Scope, and operational rules for the Top-Level Project. The Charter should refer to, and describe any refinements to, the provisions of this Development Process. The mentoring board approves the Charter of each Top-Level Project, if it divers from this process.
 
 Sub-Projects do not have separate Charters; Sub-Projects operate under the Charter of their parent Top-Level Project.
 
@@ -147,7 +147,7 @@ The leadership for a Project is composed of the Project's Project Lead(s), the l
 
 Top-level projects are managed by a Project Management Committee (PMC). A PMC has one or more PMC Leads and zero or more PMC Members. Together the PMC provides oversight and overall leadership for the projects that fall under their top-level project. The PMC as a whole, and the PMC Leads in particular, are ultimately responsible for ensuring that the openETCS Development Process is understood and followed by their projects. The PMC is additionally responsible for maintaining the top-level project's charter.
 
-PMC Leads are approved by the Mentoring Board; PMC members are elected by the existing PMC Leads and Members, and approved by the EMO(ED).**
+PMC members are elected by the existing PMC Leads and Members, and approved by the mentoring board. PMC Leads are approved by the Mentoring Board; 
 
 #### 4.5.2 Project Lead
 
@@ -159,7 +159,7 @@ In exceptional situations, such as projects with zero active committers or proje
 ### 4.6 Committers and Contributors
 
 Each Project has a Development Team, led by the Project Leaders. The Development Team is composed of Committers and Contributors. Contributors are individuals who contribute content, code, fixes, tests, documentation, or other work that is part of the Project. Committers have write access to the Project's resources (repository, task tracking system, website, build server, downloads, etc.) and are expected to influence the Project's development.
-See guidelines and checklists for electing a new committer.
+See [these guidelines and checklists](Committer-Guidelines) for electing a new committer.
 
 Contributors who have the trust of the Project's Committers can, through election, be promoted Committer for that Project. The breadth of a Committer's influence corresponds to the breadth of their contribution. A Development Team's Contributors and Committers may (and should) come from a diverse set of organizations. A Committer gains voting rights allowing them to affect the future of the Project. Becoming a Committer is a privilege that is earned by contributing and showing discipline and good judgment. It is a responsibility that should be neither given nor taken lightly, nor is it a right based on employment by any company employing existing committers.
 
