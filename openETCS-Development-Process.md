@@ -81,7 +81,7 @@ This diagram shows an example project structure as well as the openETCS councils
 
 [[/images/projectstructure.png]]
 
-Note: In the document "bootstrapping" we set up an initial structure of projects.
+Note: In the document "[bootstrapping](Process-Bootstrapping)" the initial structure of projects, PMCs, council and board members is described.
 
 The descendants of a Project are the Project itself and transitive closure of its child Projects. The top parent of a Project is the Top-Level Project at the top of the hierarchy.
 
