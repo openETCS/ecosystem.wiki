@@ -179,10 +179,10 @@ Committer, PMC Lead, Project Lead, and Council Representative(s) are roles; an i
 
 ### 4.8 Architecture Council
 
-The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring, and (iv) maintaining and revising the openETCS Development Process. **Membership in the Architecture Council is  through leadership in a PMC.**
+The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring **Membership in the Architecture Council is  through leadership in a PMC.**
 
 ### 4.9 Mentoring Board
-
+** The Mentoring board is responsible for (i) maintaining and revising the openETCS Development Process, (ii) mentoring projects, (iii) asure the implementation of the requirements of the development process described in this document. **
 
 ### 4.10 Incubator Projects
 
@@ -205,7 +205,8 @@ All projects are required to report their status at least quarterly using the ec
 Projects must provide advanced notification of upcoming features and frameworks via their Project Plan.
 ### 6.1 Mentors
 
-New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
+New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council or the Mentoring Board. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
+
 ### 6.2 Project Lifecycle
 
 Projects go through six distinct phases. The transitions from phase to phase are open and transparent public reviews.
