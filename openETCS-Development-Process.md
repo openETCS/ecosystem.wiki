@@ -2,7 +2,7 @@
 
 This document describes the Development Process for the openETCS project. In particular, it describes how participants influence, and collaborate with Projects to achieve these openETCS purposes. The process follows the template of the  Eclipse development process, including minor adaptations.
 
-The openETCS project is a vendor-neutral, open development project supplying methods, methodologies, tools, frameworks, specifications and implementations of ETCS onboard units. openETCS software are extensible in that their functionality is accessible via documented programmatic interfaces. The purpose of the openETCS project, is to advance the creation, evolution, promotion, and support of work products realted to openETCS and to cultivate both an open source community and an ecosystem of complementary products, capabilities, and services. 
+The openETCS project is a vendor-neutral, open development project supplying methods, methodologies, tools, frameworks, specifications and implementations of ETCS onboard units and related components. openETCS software are extensible in that their functionality is accessible via documented programmatic interfaces. The purpose of the openETCS project, is to advance the creation, evolution, promotion, and support of work products realted to openETCS and to cultivate both an open source community and an ecosystem of complementary products, capabilities, and services. 
 
 
 This document has the following sections:
@@ -24,7 +24,7 @@ The following describes the guiding principles used in developing this Developme
 
 openETCS is the sum of its parts (all of the Projects), and Projects should strive for the highest possible quality in documents, extensible frameworks, exemplary tools, transparent processes, and project openness.
 
-It is the responsibility of the project participants to ...cultivate...an ecosystem of complementary products, capabilities, and services.... It is therefore a key principle that the Eclipse Development Process ensures that the projects are managed for the benefit of both the open source community and the ecosystem members. To this end, all openETCS projects are required to:
+It is the responsibility of the project participants to ...cultivate...an ecosystem of complementary products, capabilities, and services.... It is therefore a key principle that the openETCS Development Process ensures that the projects are managed for the benefit of both the open source community and the ecosystem members. To this end, all openETCS projects are required to:
 * communicate their project plans and plans for new features (major and minor) in a timely, open and transparent manner;
 * create high-quality and understandable documents, which follow standards and common vocabulary 
 * create platform quality frameworks capable of supporting the building of commercial grade products on top of them; and
@@ -40,11 +40,12 @@ Essential to the Purposes of openETCS is the development of three inter-related 
   * Projects are required to explain their diversity efforts and accomplishments during Reviews.
     
 * Users - an active and engaged user community is proof-positive that the Project's exemplary tools are useful and needed. Furthermore, a large user community is one of the key factors in creating a viable ecosystem around an openETCS project, thus encouraging additional open source and commercial organizations to participate. Like all good things, a user community takes time and effort to bring to fruition, but once established is typically self-sustaining.
+
 * Adopters - an active and engaged adopter developer community is the only way to prove that an openETCS project is providing extensible frameworks and extensible tools accessible via documented APIs. Reuse of the frameworks within the companies that are contributing to the project is necessary, but not sufficient to demonstrate an adopter community. Again, creating, encouraging, and nurturing an adopter community outside of the Project's developers takes time, energy, and creativity by the Project Leadership, but is essential to the Project's long-term open source success.
 
-The Eclipse community considers the absence of any one or more of these communities as proof that the Project is not sufficiently open, transparent, and inviting, and/or that it has emphasized tools at the expense of extensible frameworks or vice versa.
+The openETCS community considers the absence of any one or more of these communities as proof that the Project is not sufficiently open, transparent, and inviting, and/or that it has emphasized tools at the expense of extensible frameworks or vice versa.
 
-## 2.4 Clear, Concise, and Evolving
+### 2.4 Clear, Concise, and Evolving
 
 It is an explicit goal of the Development Process to be as clear and concise as possible so as to help the Project teams navigate the complexities, avoid the pitfalls, and become successful as quickly as possible.
 
@@ -55,6 +56,7 @@ Similarly, this document should not place undue constraints on PMC or architectu
 The frameworks, documents, specifications, tools, projects, processes, community, and even the definition of Quality continues to, and will continue to, evolve. Creating rules or processes that force a static snapshot of any of these is detrimental to the health, growth, and ecosystem impact of openETCS.
 
 Part of the strength of this document is in what it does not say, and thus opens for community definition through convention, guidelines, and public consultation. A document with too much structure becomes too rigid and prevents the kind of innovation and change we desire for openETCS. In areas where this document is vague, we expect the Projects and Members to engage the community-at-large to clarify the current norms and expectations.
+
 ## 3. Requirements
 
 This document and any additional criteria contains requirements, recommendations, and suggestions.
@@ -62,16 +64,20 @@ This document and any additional criteria contains requirements, recommendations
 Required - Certain responsibilities and behaviors are required of participants in openETCS open source projects. Projects that fail to perform the required behaviors will be terminated by the architecture council. In keeping with the Guiding Principles, the number of requirements must be kept to an absolute minimum.
 
 Guideline - Other responsibilities and behaviors are recommended best practices. Collectively, we have learned that Projects are more likely to be successful if the team members and leaders follow these recommendations. Projects are strongly encouraged to follow these recommendations, but will not be penalized by this Process if they do not.
-## 3.1 Requirements and Guidelines
+
+### 3.1 Requirements and Guidelines
 
 This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the Eclipse Platform and to cultivate both an open source community and an ecosystem of complementary products and services.
 
-The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the architecture council.
+The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board.
+
 ## 4. Project Structure and Organization
 
 A Project is the main operational unit at openETCS. Specifically, all open source software development, all creation of documents, specifications and requirements at openETCS occurs within the context of a Project. Projects have leaders, developers, documents, code, builds, downloads, websites, and more. Projects are more than just the sum of their many parts, they are the means by which open source work is organized when presented to the communities of developers, adopters, and users. Projects provide structure that helps project participants expose their hard work to a broad audience of consumers.
 
 openETCS Projects are organized hierarchically. A special type of Project, Top-Level Projects, sit at the top of the hierarchy. Each Top-Level Project contains one or more Projects. Each Project may itself contain zero or more Projects. A Project that has one or more Projects is said to be the "parent" of those Projects. A Project that has a parent is oftentimes referred to as a Sub-Project. The term Project refers to either a Top-Level Project or a Sub-Project. Projects may be referred to as Sub-Projects or Components, but the choice of common name does not change the characteristics of the Project.
+
+This diagram shows an example project structure as well as the openETCS councils and boards, which are described in the following.
 
 [[/images/projectstructure.png]]
 
