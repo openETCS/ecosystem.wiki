@@ -67,7 +67,7 @@ Guideline - Other responsibilities and behaviors are recommended best practices.
 
 ### 3.1 Requirements and Guidelines
 
-This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the Eclipse Platform and to cultivate both an open source community and an ecosystem of complementary products and services.
+This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the openECTS project and to cultivate both an open source community and an ecosystem of complementary products and services.
 
 The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board.
 
@@ -184,13 +184,16 @@ The Architecture Council is responsible for (i) monitoring, guiding, and influen
 ### 4.9 Mentoring Board
 ** The Mentoring board is responsible for (i) maintaining and revising the openETCS Development Process, (ii) mentoring projects, (iii) asure the implementation of the requirements of the development process described in this document. **
 
-### 4.10 Incubator Projects
+### 4.10 Ecosystem Project
+The ecosystem is a regular project, which is responsible for administrative tasks around the openETCS development process. Therefore the ecosytem Project has the ability to grant access rights to projects, can maintain the openETCS documentation and so on. The ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines. The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board.
+
+### 4.11 Incubator Projects
 
 A Project may designate a Sub-Project as an "Incubator". An Incubator is a Project that is intended to perpetually remain in the Incubation phase. Incubators are an excellent place to innovate, test new ideas, grow functionality that may one day be moved into another Project, and develop new committers.
 
 Incubator Projects never have releases; they do not require yearly continuation reviews. Incubators may have builds, and downloads. They conform to the standard incubation branding requirements and are subject to the IP due diligence rules outlined for incubating Projects. Incubators do not graduate.
 
-The scope of an Incubator Project must fall within the scope of its parent project. The committer group of the Incubator Project must overlap with that of the parent project (at least one committer from the parent project must be a committer for the Incubator). Incubator projects do not require Architecture Council mentors (the parent project's committers are responsible for ensuring that the Incubator project conform to the rules set forth by the Eclipse Development Process).
+The scope of an Incubator Project must fall within the scope of its parent project. The committer group of the Incubator Project must overlap with that of the parent project (at least one committer from the parent project must be a committer for the Incubator). Incubator projects do not require Architecture Council mentors (the parent project's committers are responsible for ensuring that the Incubator project conform to the rules set forth by the openETCS Development Process).
 
 An Incubator project should designated as such by including the word "Incubator" in its name (e.g. "VV Incubator"). To do otherwise is considered exceptional and requires approval from the PMC.
 
@@ -214,13 +217,13 @@ Projects go through six distinct phases. The transitions from phase to phase are
 [[/images/Development-process-small.gif]]
 
 #### 6.2.1 Pre-proposal
-See guidelines and checklists about writing a proposal.
+See [guidelines and checklists](Project-Proposal-Guidelines) about writing a proposal.
 
-An individual or group of individuals declares their interest in, and rationale for, establishing a project. The EMO will assist such groups in the preparation of a project Proposal.
-The Pre-proposal phase ends when the Proposal is published by ecosystem team and announced to the membership by the ecosystem team.
+An individual or group of individuals declares their interest in, and rationale for, establishing a project. The menotring board and the ecosystem project will assist such groups in the preparation of a project Proposal.
+The Pre-proposal phase ends when the Proposal is published by the ecosystem project and announced to the membership by the ecosystem project.
 
 #### 6.2.2 Proposal
-See guidelines and checklists about gathering support for a proposal.
+See [guidelines and checklists](Project-Proposal-Guidelines) about gathering support for a proposal.
 
 The proposers, in conjunction with the destination PMC and the community, collaborate in public to enhance, refine, and clarify the proposal. Mentors (if necessary) for the project must be identified during this phase.
 
@@ -274,127 +277,125 @@ A Review is a fairly comprehensive process. Gathering the material for a Review 
 
 All Reviews have the same general process:
 
-    Projects are responsible for initiating the appropriate reviews. However, if a Project does not do so and the EMO believes a Review is necessary, the EMO may initiate a Review on the Project's behalf.
-    A Review then continues with the Project's Leadership requesting that the EMO(ED) schedule the Review.
-    Prior to the start of the review period, the Project leadership provides the EMO with review documentation.
-        The review documentation material always includes a document that describes the review. The minimum contents of the document are specified by the individual Review types.
-        The review documentation must be available in a format that anyone in the Eclipse membership can review. PDF and HTML are acceptable single formats.
-        The review documentation must have a correct copyright statement and license.
-        The review documentation must be archival quality. This means that the materials must be comprehensible and complete on their own without requiring explanation by a human presenter, reference to a wiki, or to other non-archived web pages.
-    The EMO announces the Review schedule and makes the documentation available to the membership-at-large.
+* Projects are responsible for initiating the appropriate reviews. However, if a Project does not do so and the ecosystem project believes a Review is necessary, the ecosystem project may initiate a Review on the Project's behalf.
+* A Review then continues with the Project's Leadership requesting that the ecosystem project schedule the Review. Prior to the start of the review period, the Project leadership provides the ecosystem project with review documentation.
+* The review documentation material always includes a document that describes the review. The minimum contents of the document are specified by the individual Review types.
+* The review documentation must be available in a format that anyone in the openETCS membership can review. PDF and HTML are acceptable single formats.
+* The review documentation must have a correct copyright statement and license.
+* The review documentation must be archival quality. This means that the materials must be comprehensible and complete on their own without requiring explanation by a human presenter, reference to a wiki, or to other non-archived web pages.
+* The ecosystem project announces the Review schedule and makes the documentation available to the membership-at-large.
 
-The criteria for the successful completion of each type of Review will be documented in writing by the EMO in guidelines made available via the www.eclipse.org website. Such guidelines will include, but are not limited to the following:
+The criteria for the successful completion of each type of Review will be documented in writing by the ecosystem project in guidelines made available via the openETCS website. Such guidelines will include, but are not limited to the following:
 
-    Clear evidence that the project has vibrant committer, adopter and user communities as appropriate for the type of Review.
-    Reasonable diversity in its committer population as appropriate for the type of Review. Diversity status must be provided not only as number of people/companies, but also in terms of effort provided by those people/companies.
-    Documented completion of all required due diligence under the Eclipse IP Policy.
-    For Continuation, Graduation and Release Reviews, the project must have a current project plan, in the format specified by the EMO, available to the community.
-    Balanced progress in creating both frameworks and extensible, exemplary tools.
-    Showcase the project's quality through project-team chosen metrics and measures, e.g., coupling, cyclomatic complexity, test/code coverage, documentation of extensions points, etc.
+* Clear evidence that the project has vibrant committer, adopter and user communities as appropriate for the type of Review.
+* Reasonable diversity in its committer population as appropriate for the type of Review. Diversity status must be provided not only as number of people/companies, but also in terms of effort provided by those people/companies.
+* Documented completion of all required due diligence under the openETCS IP Policy.
+* For Continuation, Graduation and Release Reviews, the project must have a current project plan, in the format specified by the ecosystem team, available to the community.
+* Balanced progress in creating both frameworks and extensible, exemplary tools.
+* Showcase the project's quality through project-team chosen metrics and measures, e.g., coupling, cyclomatic complexity, test/code coverage, documentation of extensions points, etc.
 
 The Review period is open for no less than one week and usually no more than two weeks of generally accepted business days.
 
-    The Review begins with the EMO's posting of the review materials at the start of the Review period
-    The proper functioning of the Eclipse Development Process is contingent on the active participation of the Eclipse Members and Committers, especially in Reviews, thus each Review has an EMO-designated discussion and feedback communication channel: a forum/newgroup, a mailing list, or some other public forum.
-    If a Committer election is required for a Review (for example, for a Creation Review), then it is held simultaneously with the Review period. Thus the election and the Review will end at the same time, allowing quick and efficient provisioning of the resulting Project.
-    The EMO(ED) approves or fails the Review based on the public comments, the scope of the Project, and the Purposes of the Eclipse Foundation as defined in the Bylaws.
-    The Review ends with the announcement of the results in the defined Review communication channel (the EMO(ED) will request that the Project Lead make this announcement).
+The Review begins with the EMO's posting of the review materials at the start of the Review period
+The proper functioning of the openETCS Development Process is contingent on the active participation of the openETCS Members and Committers, especially in Reviews, thus each Review has an ecosystem project-designated discussion and feedback communication channel: a forum/newgroup, a mailing list, or some other public forum.
+* If a Committer election is required for a Review (for example, for a Creation Review), then it is held simultaneously with the Review period. Thus the election and the Review will end at the same time, allowing quick and efficient provisioning of the resulting Project.
+* The ecosystem project approves or fails the Review based on the public comments, the scope of the Project, and the Purposes of the openETCS project.
+* The Review ends with the announcement of the results in the defined Review communication channel (the ecosystem project will request that the Project Lead make this announcement).
 
-If any Member believes that the EMO has acted incorrectly in approving or failing a Review may appeal to the Board to review the EMO's decision.
-6.3.1 Creation Review
+If any Member believes that the ecosystem project has acted incorrectly in approving or failing a Review may appeal to the Mentoring Board to review the decision.
+### 6.3.1 Creation Review
 See guidelines and checklists about Creation Reviews.
 
-The purpose of the Creation Review is to assess the community and membership response to the proposal, to verify that appropriate resources are available for the project to achieve its plan, and to serve as a committer election for the project's initial Committers. The Eclipse Foundation strives not to be a repository of "code dumps" and thus projects must be sufficiently staffed for forward progress.
+The purpose of the Creation Review is to assess the community and membership response to the proposal, to verify that appropriate resources are available for the project to achieve its plan, and to serve as a committer election for the project's initial Committers. The openETCS strives not to be a repository of "code dumps" and thus projects must be sufficiently staffed for forward progress.
 
-The Creation Review documents must include short nomination bios of the proposed initial committers. These bios should discuss their relationship to, and history with, the incoming code and/or their involvement with the area/technologies covered by the proposal. The goal is to help keep any legacy contributors connected to new project and explain that connection to the current and future Eclipse membership, as well as justify the initial Committers' participation in a meritocracy.
-6.3.2 Graduation Review
+The Creation Review documents must include short nomination bios of the proposed initial committers. These bios should discuss their relationship to, and history with, the incoming code and/or their involvement with the area/technologies covered by the proposal. The goal is to help keep any legacy contributors connected to new project and explain that connection to the current and future openETCS project, as well as justify the initial Committers' participation in a meritocracy.
+### 6.3.2 Graduation Review
 See guidelines and checklists about Graduation Reviews.
 
 The purpose of the Graduation Review is to confirm that the Project is/has:
 
-    a working and demonstrable code base of sufficiently high quality
-    active and sufficiently diverse communities appropriate to the size of the graduating code base: adopters, developers, and users
-    operating fully in the open following the Principles and Purposes of Eclipse
-    a credit to Eclipse and is functioning well within the larger Eclipse community
+* a working and demonstrable code base of sufficiently high quality 
+* active and sufficiently diverse communities appropriate to the size of the graduating code base: adopters, developers, and users
+* operating fully in the open following the Principles and Purposes of openETCS
+* a credit to openETCS and is functioning well within the larger openETCS community
 
 The Graduation Review is about the phase change from Incubation Phase to Mature Phase. If the Project and/or some of its code is simultaneously relocating to another Project, the Graduation Review will be combined with a Restructuring Review.
-6.3.3 Release Review
+### 6.3.3 Release Review
 See guidelines and checklists about Release Reviews.
 
-The purposes of a Release Review are: to summarize the accomplishments of the release, to verify that the IP Policy has been followed and all approvals have been received, to highlight any remaining quality and/or architectural issues, and to verify that the project is continuing to operate according to the Principles and Purposes of Eclipse.
+The purposes of a Release Review are: to summarize the accomplishments of the release, to verify that the IP Policy has been followed and all approvals have been received, to highlight any remaining quality and/or architectural issues, and to verify that the project is continuing to operate according to the Principles and Purposes of openETCS .
 6.3.4 Promotion Review
 
-The purpose of a Promotion Review is to determine if the Project has demonstrated the characteristics of a Top-Level Project, e.g., consistent leadership in a technical area and the recruitment of a wider developer community. The Project will already be a well-functioning Mature Eclipse Project, so evidence to the contrary will be a negative for promotion. Top-Level Projects, both through their existence and their Council memberships, have substantial influence over direction and operation of Eclipse, thus it behooves the membership to grant Top-Level status only for merit: for demonstrated service to the larger Eclipse ecosystem.
-6.3.5 Continuation Review
+The purpose of a Promotion Review is to determine if the Project has demonstrated the characteristics of a Top-Level Project, e.g., consistent leadership in a technical area and the recruitment of a wider developer community. The Project will already be a well-functioning Mature openETCS Project, so evidence to the contrary will be a negative for promotion. Top-Level Projects, both through their existence and their Council memberships, have substantial influence over direction and operation of openETCS, thus it behooves the membership to grant Top-Level status only for merit: for demonstrated service to the larger openETCS ecosystem.
+### 6.3.5 Continuation Review
 
-The purpose of a Continuation Review is to verify that a Proposal or Project continues to be a viable effort and a credit to Eclipse. The Project team will be expected to explain the recent technical progress and to demonstrate sufficient adopter, developer, and user support for the Project. The goal of the Continuation Review is to avoid having inactive projects looking promising but never actually delivering extensible frameworks and exemplary tools to the ecosystem.
-6.3.6 Termination Review
+The purpose of a Continuation Review is to verify that a Proposal or Project continues to be a viable effort and a credit to openETCS. The Project team will be expected to explain the recent technical progress and to demonstrate sufficient adopter, developer, and user support for the Project. The goal of the Continuation Review is to avoid having inactive projects looking promising but never actually delivering extensible frameworks and exemplary tools to the ecosystem.
+### 6.3.6 Termination Review
 See Termination Review "How To" for more information.
 
-The purpose of a Termination Review is to provide a final opportunity for the Committers and/or Eclipse membership to discuss the proposed withdrawal of a Proposal or archiving of a Project. The desired outcome is to find sufficient evidence of renewed interest and resources in keeping the Project or Proposal active.
-6.3.7 Move Review
+The purpose of a Termination Review is to provide a final opportunity for the Committers and/or openETCS community to discuss the proposed withdrawal of a Proposal or archiving of a Project. The desired outcome is to find sufficient evidence of renewed interest and resources in keeping the Project or Proposal active.
+### 6.3.7 Move Review
 
 A Move Review is considered to be a special type of Restructuring Review.
-6.3.8 Restructuring Review
+### 6.3.8 Restructuring Review
 
 The purpose of a Restructuring Review is to notify the community of your intent to make significant changes to one or more projects. "Significant changes" includes:
 
-    Movement of significant chunks of functionality from one project to another;
-    Modification of the project structure, e.g. combining multiple projects into a single project, or decomposing a single project into multiple projects; and/or
-    Change of project scope.
+* Movement of significant chunks of functionality from one project to another;
+* Modification of the project structure, e.g. combining multiple projects into a single project, or decomposing a single project into multiple projects; and/or
+* Change of project scope.
 
 A Restructuring Review may include the movement of significant chunks of code. A move is considered significant if it has an impact on the community (i.e. if segments of the community will notice that the code has moved). This may include entire projects, bundles, and features, but likely excludes small fragments, code snippets and individual files. The IP Log of all moved code must be reviewed prior to the start of the review period (this, typically, is a subset of the project's IP Log). If all of the code is moved out of a project, a Termination Review for that project can be combined with the Restructuring Review.
 
-Note that, regardless of whether or not a review is required, moving code from one Project to another is subject to the Eclipse IP Policy.
+Note that, regardless of whether or not a review is required, moving code from one Project to another is subject to the IP Policy.
 
 A Restructuring Review may necessitate the construction of one or more new projects. This tends to occur when an existing project is decomposed into two or more projects. In this case, a Restructuring Review is similar to a Creation Review. Any new projects that are created as part of a Restructuring Review must have their scope explicitly specified as part of the review. The scope of any new project must be a subset of the scope of the original project. Likewise, the set of committers assigned to a new project must be a subset of the committers of the original project (additional committers can be elected to the new project after it is created). Any new projects that fall outside of the scope of the original project, or wish to establish a different set of committers, must undergo the full project creation process.
 
 Committers can be moved along with code into a new project as part of the project provisioning process. Committers cannot be moved along with code into an existing project. In this case, the existing project must elect the new committers into the project.
 
-A project is expected to socialize pending changes using established communication channels prior to initiating the review. A Restructuring Review must provide the community with at least one week to review and respond to the changes. Prior to the start of that review period, the community must be provided with (via the EMO) completed review documentation that describes in specific terms what will be changed as part of the restructuring.
+A project is expected to socialize pending changes using established communication channels prior to initiating the review. A Restructuring Review must provide the community with at least one week to review and respond to the changes. Prior to the start of that review period, the community must be provided with (via the ecosystem project) completed review documentation that describes in specific terms what will be changed as part of the restructuring.
 
 This may include:
+* Name, description, scope, and committer lists of new projects that need to be created;
+* Source and target locations for moves of source code directories;
+* Reorganization of builds and downloads;
+* Contribution questionnaires (CQs) that need to be moved or piggy-back CQs that must be created;
+* Location of the approved IP Log; and
+* Other information that helps the community understand the change.
 
-    Name, description, scope, and committer lists of new projects that need to be created;
-    Source and target locations for moves of source code directories;
-    Reorganization of builds and downloads;
-    Contribution questionnaires (CQs) that need to be moved or piggy-back CQs that must be created;
-    Location of the approved IP Log; and
-    Other information that helps the community understand the change.
+### 6.3.9 Combining Reviews
 
-6.3.9 Combining Reviews
-
-Reviews can be combined at the discretion of the PMC and EMO. Multiple Projects may participate in a single Review. Similarly, multiple review types can be engaged in simultaneously. A parent Project may, for example, engage in an aggregated Release Review involving itself and some or all of its child projects; a consolidated Restructuring Review may move the code for several projects; or a Release Review may be combined with a Graduation Review. When multiple reviews are combined, the review documentation must explicitly state all of the Projects and types of reviews involved, and include the required information about each.
+Reviews can be combined at the discretion of the PMC and ecosystem project. Multiple Projects may participate in a single Review. Similarly, multiple review types can be engaged in simultaneously. A parent Project may, for example, engage in an aggregated Release Review involving itself and some or all of its child projects; a consolidated Restructuring Review may move the code for several projects; or a Release Review may be combined with a Graduation Review. When multiple reviews are combined, the review documentation must explicitly state all of the Projects and types of reviews involved, and include the required information about each.
 
 It should be noted that the purpose of combining reviews is to better serve the community, rather than to reduce effort on the part of the project (though it is fortunate when it does both). Combining a Release and Graduation review, or aggregating a Release Review of a Project and several of it's child Projects generally makes sense. Combining Release Reviews for multiple unrelated projects most likely does not.
-6.4 Releases
+## 6.4 Releases
 
-(Most of this section is borrowed and paraphrased from the excellent Apache Software Foundation Releases FAQ. The Eclipse community has many of the same beliefs about Releases as does the Apache community and their words were already excellent. The Apache Software Foundation Releases FAQ is distributed under the Apache License, Version 2.0.)
+(Most of this section is borrowed and paraphrased from the excellent Apache Software Foundation Releases FAQ. The openETCS community has many of the same beliefs about Releases as does the Apache community and their words were already excellent. The Apache Software Foundation Releases FAQ is distributed under the Apache License, Version 2.0.)
 
-Releases are, by definition, anything that is distributed outside of the Committers of a Project. If users are being directed to download a build, then that build has been released (modulo the exceptions below). All Projects and Committers must obey the Eclipse Foundation requirements on approving any release.
+Releases are, by definition, anything that is distributed outside of the Committers of a Project. If users are being directed to download a build, then that build has been released (modulo the exceptions below). All Projects and Committers must obey the openETCS requirements on approving any release.
 
 (Exception 1: nightly and integration builds) During the process of developing software and preparing a Release, various nightly and integration builds are made available to the developer community for testing purposes. Do not include any links on the project website, blogs, wikis, etc. that might encourage non-early-adopters to download and use nightly builds, release candidates, or any other similar package (links aimed at early-adopters and the project's developers are both permitted and encouraged). The only people who are supposed to know about such packages are the people following the developer mailing list and thus are aware of the limitations of such builds.
 
 (Exception 2: milestone and release candidate builds) Projects are encouraged to use an agile development process including regular milestones (for example, six week milestones). Milestones and release candidates are "almost releases" intended for adoption and testing by early adopters. Projects are allowed to have links on the project website, blogs, wikis, etc. to encourage these outside-the-committer-circle early adopters to download and test the milestones and release candidates, but such communications must include caveats explaining that these are not official Releases.
 
-    Milestones are to be labeled x.yMz, e.g., 2.3M1 (milestone 1 towards version 2.3), 2.3M2 (milestone 2 towards version 2.3), etc.
-    Release candidates are to be labeled x.yRCz, e.g., 2.3RC1 (release candidate 1 towards version 2.3).
-    Official Releases are the only downloads allowed to be labeled with x.y, e.g., 0.5, 1.0, 2.3, etc.
+* Milestones are to be labeled x.yMz, e.g., 2.3M1 (milestone 1 towards version 2.3), 2.3M2 (milestone 2 towards version 2.3), etc.
+* Release candidates are to be labeled x.yRCz, e.g., 2.3RC1 (release candidate 1 towards version 2.3).
+* Official Releases are the only downloads allowed to be labeled with x.y, e.g., 0.5, 1.0, 2.3, etc.
 
 All official Releases must have a successful Release Review before being made available for download.
 
 (Exception 3: bug fix releases with no new features) Bug fix releases (x.y.z, e.g., 2.3.1) with no new features over the base release (e.g., 2.3) are allowed to be released without an additional Release Review. If a bug fix release contains new features, then the Project must have a full Release Review.
 
-Under no circumstances are builds and milestones to be used as a substitute for doing proper official Releases. Proper Release management and reviews is a key aspect of Eclipse Quality.
-6.5 Grievance Handling
+Under no circumstances are builds and milestones to be used as a substitute for doing proper official Releases. Proper Release management and reviews is a key aspect of openETCS Quality.
+## 6.5 Grievance Handling
 
-When a Member has a concern about a Project, the Member will raise that concern with the Project's Leadership. If the Member is not satisfied with the result, the Member can raise the concern with the parent Project's Leadership. The Member can continue appeals up the Project Leadership Chain and, if still not satisfied, thence to the EMO, then the Executive Director, and finally to the Board. All appeals and discussions will abide by the Guiding Principles of being open, transparent, and public.
+When a Member has a concern about a Project, the Member will raise that concern with the Project's Leadership. If the Member is not satisfied with the result, the Member can raise the concern with the parent Project's Leadership. The Member can continue appeals up the Project Leadership Chain and, if still not satisfied, thence to the ecosystem project and finally to the Mentoring Board. All appeals and discussions will abide by the Guiding Principles of being open, transparent, and public.
 
 Member concerns may include:
 
-    Out of Scope. It is alleged that a Project is exceeding its approved scope.
-    Dysfunctional. It is alleged that a Project is not functioning correctly or is in violation of one or more requirements of the Development Process.
-    Contributor Appeal. It is alleged that a Contributor who desires to be a Committer is not being treated fairly.
-    Invalid Veto. It is alleged that a -1 vote on a Review is not in the interests of the Project and/or of Eclipse.
+* Out of Scope. It is alleged that a Project is exceeding its approved scope.
+* Dysfunctional. It is alleged that a Project is not functioning correctly or is in violation of one or more requirements of the Development Process.
+* Contributor Appeal. It is alleged that a Contributor who desires to be a Committer is not being treated fairly.
+* Invalid Veto. It is alleged that a -1 vote on a Review is not in the interests of the Project and/or of openETCS.
 
-A variety of grievance resolutions are available to the EMO up to, and including, rebooting or restarting a project with new Committers and leadership.
+A variety of grievance resolutions are available to the ecosystem project up to, and including, rebooting or restarting a project with new Committers and leadership.
