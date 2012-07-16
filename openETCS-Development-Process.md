@@ -73,6 +73,8 @@ A Project is the main operational unit at openETCS. Specifically, all open sourc
 
 openETCS Projects are organized hierarchically. A special type of Project, Top-Level Projects, sit at the top of the hierarchy. Each Top-Level Project contains one or more Projects. Each Project may itself contain zero or more Projects. A Project that has one or more Projects is said to be the "parent" of those Projects. A Project that has a parent is oftentimes referred to as a Sub-Project. The term Project refers to either a Top-Level Project or a Sub-Project. Projects may be referred to as Sub-Projects or Components, but the choice of common name does not change the characteristics of the Project.
 
+
+
 Note: In the document "bootstrapping" we set up an initial structure of projects.
 
 The descendants of a Project are the Project itself and transitive closure of its child Projects. The top parent of a Project is the Top-Level Project at the top of the hierarchy.
@@ -139,7 +141,7 @@ The leadership for a Project is composed of the Project's Project Lead(s), the l
 
 Top-level projects are managed by a Project Management Committee (PMC). A PMC has one or more PMC Leads and zero or more PMC Members. Together the PMC provides oversight and overall leadership for the projects that fall under their top-level project. The PMC as a whole, and the PMC Leads in particular, are ultimately responsible for ensuring that the openETCS Development Process is understood and followed by their projects. The PMC is additionally responsible for maintaining the top-level project's charter.
 
-**PMC Leads are approved by the Board; PMC members are elected by the existing PMC Leads and Members, and approved by the EMO(ED).**
+PMC Leads are approved by the Mentoring Board; PMC members are elected by the existing PMC Leads and Members, and approved by the EMO(ED).**
 
 #### 4.5.2 Project Lead
 
