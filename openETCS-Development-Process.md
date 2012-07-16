@@ -171,9 +171,12 @@ Committer, PMC Lead, Project Lead, and Council Representative(s) are roles; an i
 
 ### 4.8 Architecture Council
 
-The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring, and (iv) maintaining and revising the openETCS Development Process. Membership in the Architecture Council is  through membership in PMCs.
+The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring, and (iv) maintaining and revising the openETCS Development Process. **Membership in the Architecture Council is  through leadership in a PMC.**
 
-### 4.9 Incubator Projects
+### 4.9 Mentoring Board
+
+
+### 4.10 Incubator Projects
 
 A Project may designate a Sub-Project as an "Incubator". An Incubator is a Project that is intended to perpetually remain in the Incubation phase. Incubators are an excellent place to innovate, test new ideas, grow functionality that may one day be moved into another Project, and develop new committers.
 
@@ -196,7 +199,6 @@ Projects must provide advanced notification of upcoming features and frameworks 
 
 New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
 ### 6.2 Project Lifecycle
-
 
 Projects go through six distinct phases. The transitions from phase to phase are open and transparent public reviews.
 
