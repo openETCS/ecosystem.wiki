@@ -179,10 +179,10 @@ Committer, PMC Lead, Project Lead, and Council Representative(s) are roles; an i
 
 ### 4.8 Architecture Council
 
-The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring **Membership in the Architecture Council is  through leadership in a PMC.**
+The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring. Membership in the Architecture Council is  through leadership in a PMC.
 
 ### 4.9 Mentoring Board
-** The Mentoring board is responsible for (i) maintaining and revising the openETCS Development Process, (ii) mentoring projects, (iii) asure the implementation of the requirements of the development process described in this document. **
+The Mentoring board is responsible for (i) maintaining and revising the openETCS Development Process, (ii) mentoring projects, (iii) asure the implementation of the requirements of the development process described in this document.
 
 ### 4.10 Ecosystem Project
 The ecosystem is a regular project, which is responsible for administrative tasks around the openETCS development process. Therefore the ecosytem Project has the ability to grant access rights to projects, can maintain the openETCS documentation and so on. The ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines. The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board.
