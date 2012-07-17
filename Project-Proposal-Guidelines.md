@@ -24,7 +24,7 @@ Naming is a challenging issue. In order to provide a consistent name, projects m
 
 ## Clear, Concise, and Understandable Proposal
 
-The next step in establishing a new project at Eclipse is to contact the ecosystem project (EP; email openetcs-wp3a-ecosystem@googlegroups.com) and work towards a clear, concise, and understandable Proposal.
+The next step in establishing a new project at Eclipse is to contact the ecosystem project (EP; email openetcs-ecosystem@googlegroups.com) and work towards a clear, concise, and understandable Proposal.
 
 The Proposal includes:
 
