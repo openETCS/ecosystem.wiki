@@ -44,7 +44,7 @@ Past proposals are available at the [proposals page](Project-Proposals).
 ## Proposal File Format and Submission
 
 The proposal itself is a github wiki page [(please use this template we provide)](Project-Proposal-Template). This template is annotated with information and help; we suggest that you start there.
-Proposals must be emailed to openetcs-wp3a-ecosystem@googlegroups.com.
+Proposals must be emailed to openetcs-ecosystem@googlegroups.com.
 ## Mentors
 
 New projects (i.e., incubating projects) at openETCS require the supervision of at least two Mentors. The proposal can be posted prior to selecting mentors, but it cannot have a Creation Review without mentors. Thus it behooves the proposers to begin finding mentors as early as possible.
