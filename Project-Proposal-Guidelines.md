@@ -59,6 +59,7 @@ After the ecosystem project receives and agrees the proposal is ready to post, t
 * The EP drafts a declaration. The declaration is a short email message sent by the EP to the openETCS participants stating that X is proposing project Y at openETCS. The declaration has the following form: 
 
 We are notifying the openECTS community of the intent of Person P (Company Q) to propose the XYZ Project as a incubator.
+Questions and discussions of the community are posted to openetcs-proposals@googlegroups.com
 
 A brief description of the project is below. A draft project proposal has been posted here (link)
 * The EP sends you an email reminding you to read and implement the Guidelines for the Proposal Phase 
