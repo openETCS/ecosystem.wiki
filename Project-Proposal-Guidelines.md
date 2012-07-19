@@ -1,4 +1,4 @@
-An individual or group of individuals declares their interest in, and rationale for, establishing a project. The Mentoring Board as well as the ecosystem project will assist such groups in the preparation of a project Proposal.
+An individual or group of individuals declares their interest in, and rationale for, establishing a project. The Mentoring Board as well as the ecosystem project will assist such groups in the preparation of a project Proposal. Therefore contact the mentoring board and/or the ecosystem project in the pre-proposal phase and allow them to work together with the groups proposing a project to create the proposal.
 
 The Pre-proposal phase ends when the Proposal is published by the ecosystem project and announced to the openETCS project partners. 
 
