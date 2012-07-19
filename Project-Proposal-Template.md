@@ -1,4 +1,4 @@
-NOTE: This template can be downloaded [here](https://github.com/eclipsesource/openECTS-ecosystem/downloads) and edited with any text editor. Please keep the wiki syntax.
+NOTE: This template can be downloaded [here](https://github.com/openETCS/ecosystem/downloads) and edited with any text editor. Please keep the wiki syntax.
 ##Proposal
 The [NewProjectName] project is a proposed open source project under the [ContainerProjectName] Container Project (WP1, WP1, ..).
 
