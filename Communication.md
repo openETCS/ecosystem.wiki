@@ -1,4 +1,5 @@
 The project maintains the following mailing lists:
-* openETCS-ecosystem@googlegroups.com
+* ecosystem@openects.org (public)
+* ep@openetcs.org (private)
 
 Please see [this documentation](Infrastructure) how to join a mailing list.
