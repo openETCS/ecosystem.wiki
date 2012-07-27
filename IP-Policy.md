@@ -12,7 +12,7 @@ licenses will be applied for all openETCS contributions:
 
       For software contributions: The European Public License (EUPL), Vers.
       1.1 (see the license text at:
-      http://joinup.ec.europa.eu/software/page/eupl/licence-eupl). This
+      [http://joinup.ec.europa.eu/software/page/eupl/licence-eupl](http://joinup.ec.europa.eu/software/page/eupl/licence-eupl)). This
       license was already named in the full project proposal (FPP).
       For other content (esp. documents): A dual licensing approach
       applying the European Public License (EUPL), Vers. 1.1 and the
