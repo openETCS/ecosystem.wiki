@@ -10,7 +10,7 @@ concluded within the first working package of the project (during 2012).
 Unless such examination comes to different recommendations, the following
 licenses will be applied for all openETCS contributions:
 
-For software contributions: The European Public License (EUPL), Vers. 1.1 (see the license text at: [http://joinup.ec.europa.eu/software/page/eupl/licence-eupl](http://joinup.ec.europa.eu/software/page/eupl/licence-eupl)). This license was already named in the full project proposal (FPP). For other content (esp. documents): A dual licensing approach applying the European Public License (EUPL), Vers. 1.1 and the Creative-Commons-Attribution-ShareAlike 3.0 Unported (cc-by-sa) License (see license text at: http://creativecommons.org/licenses/by-sa/3.0/).
+**For software contributions: The European Public License (EUPL), Vers. 1.1 (see the license text at: [http://joinup.ec.europa.eu/software/page/eupl/licence-eupl](http://joinup.ec.europa.eu/software/page/eupl/licence-eupl)). This license was already named in the full project proposal (FPP). For other content (esp. documents): A dual licensing approach applying the European Public License (EUPL), Vers. 1.1 and the Creative-Commons-Attribution-ShareAlike 3.0 Unported (cc-by-sa) License (see license text at: http://creativecommons.org/licenses/by-sa/3.0/).**
 
 All contributors agree hereby that their contributions will be licensed
 under these licenses and they declare that they are unrestrictedly entitled
