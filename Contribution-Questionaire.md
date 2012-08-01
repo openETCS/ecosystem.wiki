@@ -1,3 +1,5 @@
+
+##Description of the fields
 * Name: Enter the name of the third-party library, document or code contribution.
 * Description: Describe the contribution. Also provide any additional information you may have regarding intellectual property rights (patents, trademarks, etc.) related to the Contribution.
 * Gist URL: Contributions should be tracked through Gist entries. Please enter the Gist url containing this contribution.
