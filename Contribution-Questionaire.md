@@ -1,9 +1,9 @@
 ############### Copy starting from here
-Name:
-Description:
-Gist URL:
-Cryptography:
-Author(s):
+* Name:
+* Description:
+* Gist URL:
+* Cryptography:
+* Author(s):
 I hereby declare that I accept to contribute following the openETCS terms of use and the openETCS IP policy.
 ############### Copy till here
 
