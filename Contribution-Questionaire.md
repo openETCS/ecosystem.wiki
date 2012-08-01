@@ -1,4 +1,4 @@
-############### Copy starting from here
+############### SNIP
 * Name:
 * Description:
 * Gist URL:
@@ -9,7 +9,7 @@
 I hereby declare that I accept to contribute following the openETCS terms of use and the openETCS IP policy.
 
 
-############### Copy till here
+############### SNAP
 
 ##Description of the fields
 * Name: Enter the name of the third-party library, document or code contribution.
