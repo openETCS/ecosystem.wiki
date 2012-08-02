@@ -3,6 +3,7 @@ This page is the entry point for all WP3a related information.
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
+* [WP3a Meeting Minutes](wiki/WP3a Meeting Minutes)
 
 # Description of Work
 
