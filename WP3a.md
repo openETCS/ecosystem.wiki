@@ -20,8 +20,8 @@ Effort is listed in person-years.
 
 Partner | 2012 | 2013 | 2014 | 2015 | Contact | Role
 ---- | ---- | ---- | ---- | ---- | ---- | ----
-Formal Mind  |  0.40    |  0.35    |  -    |  -  | [Michael Jastram](mailto:michael.jastram@formalmind.com) | Work Package Leader
- ERTMS Solutions  |  4.10    |  2.90    |  1.50    |  -      
+Formal Mind  |  0.40    |  0.35    |  -    |  -  | [Michael Jastram](mailto:michael.jastram@formalmind.com) | WP Leader
+ ERTMS Solutions  |  4.10    |  2.90    |  1.50    |  - | Stanislas Pinte
  Institut Télécom  |  0.50    |  2.00    |  2.00    |  0.90    
  Systerel  |  1.50    |  2.00    |  1.00    |  0.50    
  CEA  |  0.50    |  1.70    |  1.60    |  0.60    
@@ -47,4 +47,3 @@ Formal Mind  |  0.40    |  0.35    |  -    |  -  | [Michael Jastram](mailto:mich
  SNCF  |  0.50    |  0.40    |  -      |  -      
  Deutsches Zentrum für Luft- und Raumfahrt (DLR)  |  0.20    |  0.20    |  0.10    |  0.10    
  AEbt GmbH |  -      |  0.20    |  0.10    |  -      
-
