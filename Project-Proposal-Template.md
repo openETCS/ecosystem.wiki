@@ -21,7 +21,7 @@ The following individuals are proposed as initial committers to the project:
 We welcome additional committers and contributions.
 ## Mentors
 
-The following Architecture Council members will mentor this project:
+The following members will mentor this project:
 
 * Mentor 1
 * Mentor 2
