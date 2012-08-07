@@ -1,6 +1,6 @@
 The goal of the openETCS ecosystem project is to provide the development process, guidelines and the infrastucture for the openETCS ecosystem.
 
-* [Project Proposals](Project-Proposals)
+* [Project Proposals](wiki/Project-Proposals)
 * [Documentation](wiki/Documentation)
 * [Report a Bug or Issue](issues)
 * [Communication](wiki/Communication)
