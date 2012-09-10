@@ -7,3 +7,4 @@ The goal of the openETCS ecosystem project is to provide the development process
 * [Getting involved](wiki/Getting-Involved)
 * [Downloads](downloads)
 * [Project Plan](wiki/Project-Plan)
+* [Mailing Lists](https://github.com/openETCS/ecosystem/wiki/mailing-lists)
