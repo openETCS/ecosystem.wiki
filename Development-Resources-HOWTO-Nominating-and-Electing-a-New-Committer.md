@@ -10,9 +10,9 @@ xmlns="http://www.w3.org/TR/REC-html40" xml:lang="en">
 <meta name=Generator content="Microsoft Word 11">
 <meta name=Originator content="Microsoft Word 11">
 <link rel=File-List
-href="view-source%20wiki.openETCS.org%20Development_Resources%20HOWTO%20Nominating_and_Electing_a_New_Committer-Dateien/filelist.xml">
+href="20120916_view-source%20wiki.openETCS.org%20Development_Resources%20HOWTO%20Nominating_and_Electing_a_New_Committer-Dateien/filelist.xml">
 <link rel=Edit-Time-Data
-href="view-source%20wiki.openETCS.org%20Development_Resources%20HOWTO%20Nominating_and_Electing_a_New_Committer-Dateien/editdata.mso">
+href="20120916_view-source%20wiki.openETCS.org%20Development_Resources%20HOWTO%20Nominating_and_Electing_a_New_Committer-Dateien/editdata.mso">
 <!--[if !mso]>
 <style>
 v\:* {behavior:url(#default#VML);}
@@ -28,16 +28,16 @@ Eclipsepedia</title>
   <o:Author>KlausRuedigerHase</o:Author>
   <o:Template>Normal</o:Template>
   <o:LastAuthor>KlausRuedigerHase</o:LastAuthor>
-  <o:Revision>3</o:Revision>
-  <o:Created>2012-09-16T10:16:00Z</o:Created>
-  <o:LastSaved>2012-09-16T10:16:00Z</o:LastSaved>
+  <o:Revision>2</o:Revision>
+  <o:Created>2012-09-16T10:41:00Z</o:Created>
+  <o:LastSaved>2012-09-16T10:41:00Z</o:LastSaved>
   <o:Pages>4</o:Pages>
-  <o:Words>2641</o:Words>
-  <o:Characters>16645</o:Characters>
+  <o:Words>2632</o:Words>
+  <o:Characters>16584</o:Characters>
   <o:Company>Deutsche Bahn AG</o:Company>
   <o:Lines>138</o:Lines>
   <o:Paragraphs>38</o:Paragraphs>
-  <o:CharactersWithSpaces>19248</o:CharactersWithSpaces>
+  <o:CharactersWithSpaces>19178</o:CharactersWithSpaces>
   <o:Version>11.9999</o:Version>
  </o:DocumentProperties>
 </xml><![endif]--><!--[if gte mso 9]><xml>
@@ -435,17 +435,6 @@ var wgEnableWriteAPI = false;
 <div id=column-content>
 
 <div id=content>
-
-<div id=tabs>
-
-<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto'><span
-lang=EN style='mso-ansi-language:EN'><o:p>&nbsp;</o:p></span></p>
-
-</div>
-
-<h1><span lang=EN style='mso-ansi-language:EN'><script  type="text/javascript">
- if (window.isMSIE55) fixalpha(); 
-</script>Development Resources/HOWTO/Nominating and Electing a New Committer<o:p></o:p></span></h1>
 
 <div id=bodyContent>
 
