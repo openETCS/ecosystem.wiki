@@ -18,7 +18,9 @@ To make a contribution to a project, please follow these steps:
 
 
 I hereby declare that I accept to contribute following the openETCS terms of use and the openETCS IP policy.
+
 http://openetcs.org/termsofuse/
+
 https://github.com/openETCS/ecosystem/wiki/IP-Policy
 
 
