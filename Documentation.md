@@ -1,5 +1,6 @@
 This document describes the openETCS development process and provides links to related guidelines:
 * [openECTS Development Process](openETCS-Development-Process)
+* [Contribution Guidelines](Contribution-Guidelines)
 
 ##Proposal Phase
 * [Proposal Guidelines](Project-Proposal-Guidelines)
