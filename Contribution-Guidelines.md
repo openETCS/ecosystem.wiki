@@ -6,7 +6,7 @@ To make a contribution to a project, please follow these steps:
 2. Communicate your contribution with the team of committers on the respective project. If there is issue in the projects GitHub, create one
 3. Depending on the type of contribution:
   * Create a new [Gist](https://gist.github.com/), containing the contribution
-  * Create a fork of the original repository and issue a pull request
+  * Create a fork of the original repository and issue a pull request see also the [Fork Tutorial](Fork-Tutorial)
 4. Copy the following template, create a comment on the issue in the GitHub and fill in the required information. The description of the required fiels can be found below.
 
 ############### SNIP
