@@ -17,7 +17,7 @@ under these licenses and they declare that they are unrestrictedly entitled
 to apply the respective license(s) to their contributions. The final
 decision about the definite licenses to be used for the openETCS
 contributions will be taken, after consultation of all project partners, by
-the (### steering committee). The steering committee will take the
+the openETCS Project Coordination Committee (PCC). The PCC will take the
 recommendations of the license strategy examination into consideration. The
-final decision about the license scheme will be made subject of the project
-cooperation agreement.
+final decision about the license scheme will be made subject of the Project
+Cooperation Agreement (PCA).
