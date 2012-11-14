@@ -1,6 +1,6 @@
 This page documents the process of electing and approving a new committer.
 
-1. Proposal and Election
+## Proposal and Election
 The committer is proposed by an existing committer and elected according to the [openECTS Development process](openETCS-Development-Process). The project lead notifies the project office about the new committer, including the following information:
 
 * Full name
