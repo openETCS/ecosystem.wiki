@@ -61,7 +61,7 @@ Part of the strength of this document is in what it does not say, and thus opens
 
 This document and any additional criteria contains requirements, recommendations, and suggestions.
 
-Required - Certain responsibilities and behaviors are required of participants in openETCS open source projects. Projects that fail to perform the required behaviors will be terminated by the architecture council. In keeping with the Guiding Principles, the number of requirements must be kept to an absolute minimum.
+Required - Certain responsibilities and behaviors are required of participants in openETCS open source projects. Projects that fail to perform the required behaviors will be terminated by the PCB. In keeping with the Guiding Principles, the number of requirements must be kept to an absolute minimum.
 
 Guideline - Other responsibilities and behaviors are recommended best practices. Collectively, we have learned that Projects are more likely to be successful if the team members and leaders follow these recommendations. Projects are strongly encouraged to follow these recommendations, but will not be penalized by this Process if they do not.
 
