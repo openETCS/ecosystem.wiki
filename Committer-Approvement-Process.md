@@ -14,7 +14,7 @@ The committer is proposed by an existing committer and elected according to the 
 The project office checks if the committer nomination follows the rules and goals of the [openECTS Development process](openETCS-Development-Process), especially in terms of transparency, openess and diversity. The project office reviews the gitHub account of the committer, the account should contain the full name and the affiliation. The project office gets aprovement for the new committer by the representative of the PMB.
 
 ## Paperwork
-The project office sends the committer agreement to the committer and recieves the signed version of it.
+The project office sends the committer agreement to the committer and receives the signed version of it.
 
 ## Infrastructure
 The project office:
