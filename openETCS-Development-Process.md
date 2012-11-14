@@ -81,7 +81,7 @@ This diagram shows an example project structure as well as the openETCS councils
 
 [[/images/projectstructure.png]]
 
-Note: In the document "[bootstrapping](Process-Bootstrapping)" the initial structure of projects, PMCs, council and board members is described.
+Note: In the document "[bootstrapping](Process-Bootstrapping)" the initial structure of projects, PMB and board members is described.
 
 The descendants of a Project are the Project itself and transitive closure of its child Projects. The top parent of a Project is the Top-Level Project at the top of the hierarchy.
 
@@ -145,17 +145,17 @@ The leadership for a Project is composed of the Project's Project Lead(s), the l
 
 #### 4.5.1 Project Lead
 
-openETCS Projects are managed by one or more Project Leads. Project Leads are responsible for ensuring that their Project's Committers are following the openETCS Development Process, and that the project is engaging in the right sorts of activities to develop vibrant communities of users, adopters, and contributors. The initial project leadership is appointed and approved in the creation review. Subsequently, additional Project Leads must be elected by the project's Committers and approved by the Project's PMC.
+openETCS Projects are managed by one or more Project Leads. Project Leads are responsible for ensuring that their Project's Committers are following the openETCS Development Process, and that the project is engaging in the right sorts of activities to develop vibrant communities of users, adopters, and contributors. The initial project leadership is appointed and approved in the creation review. Subsequently, additional Project Leads must be elected by the project's Committers and approved by the PMB.
 
-In the unlikely event that a member of the Project leadership becomes disruptive to the process or ceases to contribute for an extended period, the member may be removed by the unanimous vote of the remaining Project Leads (if there are at least two other Project Leads), or unanimous vote of the Project's PMC.
+In the unlikely event that a member of the Project leadership becomes disruptive to the process or ceases to contribute for an extended period, the member may be removed by the unanimous vote of the remaining Project Leads (if there are at least two other Project Leads), or unanimous vote of the PMB.
 
 In exceptional situations, such as projects with zero active committers or projects with disruptive Committers and no effective Project Leads, the Project Leadership Chain has the authority to make changes (add, remove) to the set of committers and/or Project Leads of that project.
 
 #### 4.5.2 Project Management Committee (PMC)
 
-Top-level projects are managed by a Project Management Committee (PMC). A PMC has one or more PMC Leads and zero or more PMC Members. Together the PMC provides oversight and overall leadership for the projects that fall under their top-level project. The PMC as a whole, and the PMC Leads in particular, are ultimately responsible for ensuring that the openETCS Development Process is understood and followed by their projects. The PMC is additionally responsible for maintaining the top-level project's charter.
+If top-level projects grow, the PMB can nominate a Project Management Committee (PMC). A PMC has one or more PMC Leads and zero or more PMC Members. Together the PMC provides oversight and overall leadership for the projects that fall under their top-level project. The PMC as a whole, and the PMC Leads in particular, are ultimately responsible for ensuring that the openETCS Development Process is understood and followed by their projects. The PMC is additionally responsible for maintaining the top-level project's charter and aprooving new projects and committers.
 
-PMC members are elected by the existing PMC Leads and Members, and approved by the mentoring board. PMC Leads are approved by the Mentoring Board; 
+PMC members are elected by the existing PMC Leads and Members, and approved by the PMB. 
 ### 4.6 Committers and Contributors
 
 Each Project has a Development Team, led by the Project Leaders. The Development Team is composed of Committers and Contributors. Contributors are individuals who contribute content, code, fixes, tests, documentation, or other work that is part of the Project. Committers have write access to the Project's resources (repository, task tracking system, website, build server, downloads, etc.) and are expected to influence the Project's development.
@@ -163,7 +163,7 @@ See [these guidelines and checklists](Committer-Guidelines) for electing a new c
 
 Contributors who have the trust of the Project's Committers can, through election, be promoted Committer for that Project. The breadth of a Committer's influence corresponds to the breadth of their contribution. A Development Team's Contributors and Committers may (and should) come from a diverse set of organizations. A Committer gains voting rights allowing them to affect the future of the Project. Becoming a Committer is a privilege that is earned by contributing and showing discipline and good judgment. It is a responsibility that should be neither given nor taken lightly, nor is it a right based on employment by any company employing existing committers.
 
-The election process begins with an existing Committer on the same Project nominating the Contributor. The Project's Committers will vote for a period of no less than one week of standard business days. If there are at least three (3) positive votes and no negative votes within the voting period, the Contributor is recommended to the project's PMC for commit privileges. If there are three (3) or fewer Committers on the Project, a unanimous positive vote of all Committers is substituted. If the PMC approves, and the Contributor signs the appropriate Committer legal agreements established by the ecosystem project (wherein, at the very least, the Developer agrees to contribute under the EUPL), the Contributor becomes a Committer and is given write access to the source code for that Project.
+The election process begins with an existing Committer on the same Project nominating the Contributor. The Project's Committers will vote for a period of no less than one week of standard business days. If there are at least three (3) positive votes and no negative votes within the voting period, the Contributor is recommended to the project's PMB for commit privileges. If there are three (3) or fewer Committers on the Project, a unanimous positive vote of all Committers is substituted. If the PMB approves, and the Contributor signs the appropriate Committer legal agreements (wherein, at the very least, the Developer agrees to contribute under the EUPL), the Contributor becomes a Committer and is given write access to the source code for that Project.
 
 At times, Committers may become inactive for a variety of reasons. The decision making process of the Project relies on active committers who respond to discussions and vote in a constructive and timely manner. The Project Leaders are responsible for ensuring the smooth operation of the Project. A Committer who is disruptive, does not participate actively, or has been inactive for an extended period may have his or her commit status revoked by the Project Leaders. (Unless otherwise specified, "an extended period" is defined as "no activity for more than six months".)
 
@@ -175,27 +175,30 @@ Committers are required to track, participate in, and vote on, relevant discussi
 
 Committers are responsible for proactively reporting problems in the task tracking system, and annotating problem reports with status information, explanations, clarifications, or requests for more information from the submitter. Committers are responsible for updating problem reports when they have done work related to the problem.
 
-Committer, PMC Lead, Project Lead, and Council Representative(s) are roles; an individual may take on more than one of these roles simultaneously.
+Committer, PMC Lead, Project Lead, and Board Representative(s) are roles; an individual may take on more than one of these roles simultaneously.
 
-### 4.8 Architecture Council
+### 4.8 Project Management Board (PMB)
 
-The Architecture Council is responsible for (i) monitoring, guiding, and influencing the software architectures used by Projects, (ii) establishing the communication between specification projects and implementation projects (iii) new project mentoring. Membership in the Architecture Council is  through leadership in a PMC.
+The PMB is responsible for (i) maintaining and revising the openETCS Development Process,  (ii) asure the implementation of the requirements of the development process described in this document.(iii) monitoring, guiding, and influencing the software architectures used by Projects, (iv) establishing the communication between specification projects and implementation projects
 
 ### 4.9 Mentoring Board
-The Mentoring board is responsible for (i) maintaining and revising the openETCS Development Process, (ii) mentoring projects, (iii) asure the implementation of the requirements of the development process described in this document.
+The Mentoring board is responsible for mentoring projects and advising.
 
-### 4.10 Ecosystem Project
-The ecosystem is a regular project, which is responsible for administrative tasks around the openETCS development process. Therefore the ecosytem Project has the ability to grant access rights to projects, can maintain the openETCS documentation and so on. The ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines. The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board.
+### 4.10 Project Office
+The project office is responsible for administrative tasks around the openETCS development process. Therefore the project office has the ability to grant access rights to projects, can maintain the openETCS documentation and so on. The project office is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines. The project office is not permitted to override or ignore the requirements listed in this document without agreement of the PMB.
 
-### 4.11 Incubator Projects
+### 4.11 Ecosystem Project
+The ecosystem is a regular project, which is responsible for developing proposes solutions for the infrastructure as well as process refinements and additional guidelines. Therefore the ecosystem collaborates with the project office.
+
+### 4.12 Incubator Projects
 
 A Project may designate a Sub-Project as an "Incubator". An Incubator is a Project that is intended to perpetually remain in the Incubation phase. Incubators are an excellent place to innovate, test new ideas, grow functionality that may one day be moved into another Project, and develop new committers.
 
 Incubator Projects never have releases; they do not require yearly continuation reviews. Incubators may have builds, and downloads. They conform to the standard incubation branding requirements and are subject to the IP due diligence rules outlined for incubating Projects. Incubators do not graduate.
 
-The scope of an Incubator Project must fall within the scope of its parent project. The committer group of the Incubator Project must overlap with that of the parent project (at least one committer from the parent project must be a committer for the Incubator). Incubator projects do not require Architecture Council mentors (the parent project's committers are responsible for ensuring that the Incubator project conform to the rules set forth by the openETCS Development Process).
+The scope of an Incubator Project must fall within the scope of its parent project. The committer group of the Incubator Project must overlap with that of the parent project (at least one committer from the parent project must be a committer for the Incubator). Incubator projects do not require mentors (the parent project's committers are responsible for ensuring that the Incubator project conform to the rules set forth by the openETCS Development Process).
 
-An Incubator project should designated as such by including the word "Incubator" in its name (e.g. "VV Incubator"). To do otherwise is considered exceptional and requires approval from the PMC.
+An Incubator project should designated as such by including the word "Incubator" in its name (e.g. "VV Incubator"). To do otherwise is considered exceptional and requires approval from the PMB.
 
 Only Top-Level Projects and Projects in the Mature phase may create an Incubator. Incubators are created via a Creation Review. Alternatively, an Incubator can be created as part of a Graduation, Promotion, or Restructuring Review. A proposal is not required to create an Incubator project.
 
@@ -203,12 +206,12 @@ Only Top-Level Projects and Projects in the Mature phase may create an Incubator
 
 Projects must work within their Scope. Projects that desire to expand beyond their current Scope must seek an enlargement of their Scope using a public Review as described below. Further, projects must fit within the scope defined by their containing projects and the scope defined in the charter of their Top-Level Project.
 
-All projects are required to report their status at least quarterly using the ecosystem project's defined status reporting procedures.
+All projects are required to report their status at least quarterly using the defined status reporting procedures.
 
 Projects must provide advanced notification of upcoming features and frameworks via their Project Plan.
 ### 6.1 Mentors
 
-New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only Release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Architecture Council or the Mentoring Board. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
+New Proposals that intend to do a Release are required to have at least two Mentors. New Proposals that will only release as part of a parent Project's Release are not required to have Mentors. Mentors must be members of the Mentoring Board. The Mentors (including name, affiliation, and current projects/roles) must be listed in the Proposal. Mentors are required to monitor and advise the new Project during its Incubation Phase, but are released from that duty once the Project graduates to the Mature Phase.
 
 ### 6.2 Project Lifecycle
 
@@ -219,17 +222,17 @@ Projects go through six distinct phases. The transitions from phase to phase are
 #### 6.2.1 Pre-proposal
 See [guidelines and checklists](Project-Proposal-Guidelines) about writing a proposal.
 
-An individual or group of individuals declares their interest in, and rationale for, establishing a project. The menotring board and the ecosystem project will assist such groups in the preparation of a project Proposal.
-The Pre-proposal phase ends when the Proposal is published by the ecosystem project and announced to the membership by the ecosystem project.
+An individual or group of individuals declares their interest in, and rationale for, establishing a project. The menotring board will assist such groups in the preparation of a project Proposal.
+The Pre-proposal phase ends when the Proposal is published by the project office and announced to the membership by the project office.
 
 #### 6.2.2 Proposal
 See [guidelines and checklists](Project-Proposal-Guidelines) about gathering support for a proposal.
 
-The proposers, in conjunction with the destination PMC and the community, collaborate in public to enhance, refine, and clarify the proposal. Mentors (if necessary) for the project must be identified during this phase.
+The proposers, in conjunction with the destination PMB and the community, collaborate in public to enhance, refine, and clarify the proposal. Mentors (if necessary) for the project must be identified during this phase.
 
 * The Proposal phase ends with a Creation Review, or withdrawal.
 * The Proposal may be withdrawn by the proposers.
-* The ecosystem team will withdraw a proposal that has been inactive for more than six months.
+* The project office will withdraw a proposal that has been inactive for more than six months.
 
 #### 6.2.3 Incubation
 See guidelines and checklists about incubation.
@@ -277,32 +280,31 @@ A Review is a fairly comprehensive process. Gathering the material for a Review 
 
 All Reviews have the same general process:
 
-* Projects are responsible for initiating the appropriate reviews. However, if a Project does not do so and the ecosystem project believes a Review is necessary, the ecosystem project may initiate a Review on the Project's behalf.
-* A Review then continues with the Project's Leadership requesting that the ecosystem project schedule the Review. Prior to the start of the review period, the Project leadership provides the ecosystem project with review documentation.
+* Projects are responsible for initiating the appropriate reviews. However, if a Project does not do so and the project office believes a Review is necessary, the project may initiate a Review on the Project's behalf.
+* A Review then continues with the Project's Leadership requesting that the project office schedule the Review. Prior to the start of the review period, the Project leadership provides the project office with review documentation.
 * The review documentation material always includes a document that describes the review. The minimum contents of the document are specified by the individual Review types.
 * The review documentation must be available in a format that anyone in the openETCS membership can review. PDF and HTML are acceptable single formats.
 * The review documentation must have a correct copyright statement and license.
 * The review documentation must be archival quality. This means that the materials must be comprehensible and complete on their own without requiring explanation by a human presenter, reference to a wiki, or to other non-archived web pages.
-* The ecosystem project announces the Review schedule and makes the documentation available to the membership-at-large.
+* The project office announces the Review schedule and makes the documentation available to the membership-at-large.
 
-The criteria for the successful completion of each type of Review will be documented in writing by the ecosystem project in guidelines made available via the openETCS website. Such guidelines will include, but are not limited to the following:
+The criteria for the successful completion of each type of Review will be documented in writing by the project office in guidelines made available via the openETCS website. Such guidelines will include, but are not limited to the following:
 
 * Clear evidence that the project has vibrant committer, adopter and user communities as appropriate for the type of Review.
 * Reasonable diversity in its committer population as appropriate for the type of Review. Diversity status must be provided not only as number of people/companies, but also in terms of effort provided by those people/companies.
 * Documented completion of all required due diligence under the openETCS IP Policy.
-* For Continuation, Graduation and Release Reviews, the project must have a current project plan, in the format specified by the ecosystem team, available to the community.
+* For Continuation, Graduation and Release Reviews, the project must have a current project plan, in the format specified by project office, available to the community.
 * Balanced progress in creating both frameworks and extensible, exemplary tools.
 * Showcase the project's quality through project-team chosen metrics and measures, e.g., coupling, cyclomatic complexity, test/code coverage, documentation of extensions points, etc.
 
 The Review period is open for no less than one week and usually no more than two weeks of generally accepted business days.
 
-The Review begins with the EMO's posting of the review materials at the start of the Review period
-The proper functioning of the openETCS Development Process is contingent on the active participation of the openETCS Members and Committers, especially in Reviews, thus each Review has an ecosystem project-designated discussion and feedback communication channel: a forum/newgroup, a mailing list, or some other public forum.
+The Review begins with the project offices's posting of the review materials at the start of the Review period. The proper functioning of the openETCS Development Process is contingent on the active participation of the openETCS Members and Committers, especially in Reviews, thus each Review has an project-designated discussion and feedback communication channel: a forum/newgroup, a mailing list, or some other public forum.
 * If a Committer election is required for a Review (for example, for a Creation Review), then it is held simultaneously with the Review period. Thus the election and the Review will end at the same time, allowing quick and efficient provisioning of the resulting Project.
-* The ecosystem project approves or fails the Review based on the public comments, the scope of the Project, and the Purposes of the openETCS project.
-* The Review ends with the announcement of the results in the defined Review communication channel (the ecosystem project will request that the Project Lead make this announcement).
+* The project office approves or fails the Review based on the public comments, the scope of the Project, and the Purposes of the openETCS project.
+* The Review ends with the announcement of the results in the defined Review communication channel (the project office will request that the Project Lead make this announcement).
 
-If any Member believes that the ecosystem project has acted incorrectly in approving or failing a Review may appeal to the Mentoring Board to review the decision.
+If any Member believes that the project office has acted incorrectly in approving or failing a Review may appeal to the PMB to review the decision.
 ### 6.3.1 Creation Review
 See guidelines and checklists about Creation Reviews.
 
@@ -353,7 +355,7 @@ A Restructuring Review may necessitate the construction of one or more new proje
 
 Committers can be moved along with code into a new project as part of the project provisioning process. Committers cannot be moved along with code into an existing project. In this case, the existing project must elect the new committers into the project.
 
-A project is expected to socialize pending changes using established communication channels prior to initiating the review. A Restructuring Review must provide the community with at least one week to review and respond to the changes. Prior to the start of that review period, the community must be provided with (via the ecosystem project) completed review documentation that describes in specific terms what will be changed as part of the restructuring.
+A project is expected to socialize pending changes using established communication channels prior to initiating the review. A Restructuring Review must provide the community with at least one week to review and respond to the changes. Prior to the start of that review period, the community must be provided with (via the project office) completed review documentation that describes in specific terms what will be changed as part of the restructuring.
 
 This may include:
 * Name, description, scope, and committer lists of new projects that need to be created;
@@ -365,7 +367,7 @@ This may include:
 
 ### 6.3.9 Combining Reviews
 
-Reviews can be combined at the discretion of the PMC and ecosystem project. Multiple Projects may participate in a single Review. Similarly, multiple review types can be engaged in simultaneously. A parent Project may, for example, engage in an aggregated Release Review involving itself and some or all of its child projects; a consolidated Restructuring Review may move the code for several projects; or a Release Review may be combined with a Graduation Review. When multiple reviews are combined, the review documentation must explicitly state all of the Projects and types of reviews involved, and include the required information about each.
+Reviews can be combined at the discretion of the PMB and project office. Multiple Projects may participate in a single Review. Similarly, multiple review types can be engaged in simultaneously. A parent Project may, for example, engage in an aggregated Release Review involving itself and some or all of its child projects; a consolidated Restructuring Review may move the code for several projects; or a Release Review may be combined with a Graduation Review. When multiple reviews are combined, the review documentation must explicitly state all of the Projects and types of reviews involved, and include the required information about each.
 
 It should be noted that the purpose of combining reviews is to better serve the community, rather than to reduce effort on the part of the project (though it is fortunate when it does both). Combining a Release and Graduation review, or aggregating a Release Review of a Project and several of it's child Projects generally makes sense. Combining Release Reviews for multiple unrelated projects most likely does not.
 ## 6.4 Releases
@@ -389,7 +391,7 @@ All official Releases must have a successful Release Review before being made av
 Under no circumstances are builds and milestones to be used as a substitute for doing proper official Releases. Proper Release management and reviews is a key aspect of openETCS Quality.
 ## 6.5 Grievance Handling
 
-When a Member has a concern about a Project, the Member will raise that concern with the Project's Leadership. If the Member is not satisfied with the result, the Member can raise the concern with the parent Project's Leadership. The Member can continue appeals up the Project Leadership Chain and, if still not satisfied, thence to the ecosystem project and finally to the Mentoring Board. All appeals and discussions will abide by the Guiding Principles of being open, transparent, and public.
+When a Member has a concern about a Project, the Member will raise that concern with the Project's Leadership. If the Member is not satisfied with the result, the Member can raise the concern with the parent Project's Leadership. The Member can continue appeals up the Project Leadership Chain and, if still not satisfied, thence to the project office and finally to the Mentoring Board. All appeals and discussions will abide by the Guiding Principles of being open, transparent, and public.
 
 Member concerns may include:
 
@@ -398,4 +400,4 @@ Member concerns may include:
 * Contributor Appeal. It is alleged that a Contributor who desires to be a Committer is not being treated fairly.
 * Invalid Veto. It is alleged that a -1 vote on a Review is not in the interests of the Project and/or of openETCS.
 
-A variety of grievance resolutions are available to the ecosystem project up to, and including, rebooting or restarting a project with new Committers and leadership.
+A variety of grievance resolutions are available to the project office up to, and including, rebooting or restarting a project with new Committers and leadership.
