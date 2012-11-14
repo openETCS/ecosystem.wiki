@@ -67,9 +67,9 @@ Guideline - Other responsibilities and behaviors are recommended best practices.
 
 ### 3.1 Requirements and Guidelines
 
-This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the openECTS project and to cultivate both an open source community and an ecosystem of complementary products and services.
+This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the PCB with support of the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the openECTS project and to cultivate both an open source community and an ecosystem of complementary products and services.
 
-The ecosystem project is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board.
+_The PCB is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board._
 
 ## 4. Project Structure and Organization
 
