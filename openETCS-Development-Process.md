@@ -51,7 +51,7 @@ It is an explicit goal of the Development Process to be as clear and concise as 
 
 This document imposes requirements and constraints on the operation of the Projects, and it does so on behalf of the openETCS community. It is an explicit goal of the Development Process to provide as much freedom and autonomy to the Projects as possible while ensuring the collective qualities benefit the entire openETCS community.
 
-Similarly, this document should not place undue constraints on Project Leads, the PCB or committers that prevent them from governing the process as necessary. We cannot foresee all circumstances and as such should be cautious of being overly prescriptive and/or requiring certain fixed metrics.
+Similarly, this document should not place undue constraints on Project Leads, the Project Management Board (PMB) or committers that prevent them from governing the process as necessary. We cannot foresee all circumstances and as such should be cautious of being overly prescriptive and/or requiring certain fixed metrics.
 
 The frameworks, documents, specifications, tools, projects, processes, community, and even the definition of Quality continues to, and will continue to, evolve. Creating rules or processes that force a static snapshot of any of these is detrimental to the health, growth, and ecosystem impact of openETCS.
 
@@ -61,15 +61,15 @@ Part of the strength of this document is in what it does not say, and thus opens
 
 This document and any additional criteria contains requirements, recommendations, and suggestions.
 
-Required - Certain responsibilities and behaviors are required of participants in openETCS open source projects. Projects that fail to perform the required behaviors will be terminated by the PCB. In keeping with the Guiding Principles, the number of requirements must be kept to an absolute minimum.
+Required - Certain responsibilities and behaviors are required of participants in openETCS open source projects. Projects that fail to perform the required behaviors will be terminated by the PMB. In keeping with the Guiding Principles, the number of requirements must be kept to an absolute minimum.
 
 Guideline - Other responsibilities and behaviors are recommended best practices. Collectively, we have learned that Projects are more likely to be successful if the team members and leaders follow these recommendations. Projects are strongly encouraged to follow these recommendations, but will not be penalized by this Process if they do not.
 
 ### 3.1 Requirements and Guidelines
 
-This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the PCB with support of the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the openECTS project and to cultivate both an open source community and an ecosystem of complementary products and services.
+This document is entirely composed of requirements. In addition to the requirements specified in this Development Process, the PMB with advise from the ecosystem project is instructed to clarify, expand, and extend this Process by creating a set of openECTS Project Development Guidelines to advance the creation, evolution, promotion, and support of the openECTS project and to cultivate both an open source community and an ecosystem of complementary products and services.
 
-_The PCB is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board._
+_The PMB is not permitted to override or ignore the requirements listed in this document without agreement of the mentoring board._
 
 ## 4. Project Structure and Organization
 
@@ -127,7 +127,7 @@ Any Project in the Incubation Phase must correctly identify its website and Rele
 
 ### 4.4 Scope
 
-Each Top-Level Project has a Charter which describes the purpose, Scope, and operational rules for the Top-Level Project. The Charter should refer to, and describe any refinements to, the provisions of this Development Process. The mentoring board approves the Charter of each Top-Level Project, if it divers from this process.
+Each Top-Level Project has a Charter which describes the purpose, Scope, and operational rules for the Top-Level Project. The Charter should refer to, and describe any refinements to, the provisions of this Development Process. The PMB approves the Charter of each Top-Level Project, if it divers from this process.
 
 Sub-Projects do not have separate Charters; Sub-Projects operate under the Charter of their parent Top-Level Project.
 
