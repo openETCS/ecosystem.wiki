@@ -1,8 +1,7 @@
 The openETCS development process needs an initial set-up to bootstrap itself. Therefore the following initial projects and roles are assigned from scratch:
 
-* There is one top-level project for every WorkPackage defined in the ITEA project proposal, i.e. WP1, WP2, WP3a, WP3b, WP4, WP5, WP6.
-* The ecosystem project exists as a first graduated project under the top-level project WP3a. The project has an initial set of committers, but is open to any interested party. The administrative tasks of the ecosystem project shall be transferred to administrative stuff from WP1.
-* The initial PMCs consist of all assigned WP-leaders as well as all task leaders. The WP-leader is the first PMC lead.
-* The mentoring board initially consists of the project leader, additional representatives he/she selects and a representative of the ecosystem project.
-* The Architecture Council consists of the PMC leads, i.e. the WP-leaders.
-* The ecosystem project will propose an election process for the PMCs, the Architecture Council, and the Mentoring Board, once the openETCS project has shown activity; time frame for this proposal is end of 2012.
+* The PCB consists of the openETCS project lead and the WP leaders. Additional members can be elected
+* There is one top-level project for every WorkPackage defined in the ITEA project proposal, i.e. WP1, WP2, WP3a, WP3b, WP4, WP5, WP6. The names of these projects are descriptive, e.g. "toolchain" for WP3a. The project leads of the top-level projects are the corresponding WP leaders. They are allowed to initially nominate up to three committers. These committers should be from different partners.
+* The ecosystem project exists as a first graduated project under the top-level project WP3a. The project has an initial set of committers, but is open to any interested party. The administrative tasks of the ecosystem project shall be transferred to the project office.
+* The mentoring board is nominated and aprooved by the PMB
+* In a preparation phase, top-level projects can be privat repositories, until the PCA is signed. Those projects will be converted to public projects including their history and mailing lists within 6 month after the PCA has been signed including the history. If projects are not made public, they can be terminated by the PMB.
