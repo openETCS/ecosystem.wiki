@@ -56,7 +56,7 @@ Mentors are members of the Architecture Council and the Mentoring Board, i.e. al
 
 ## Posting and Declaration
 
-After the ecosystem project receives and agrees the proposal is ready to post, the following steps are taken:
+After the project office receives and agrees the proposal is ready to post, the following steps are taken:
 
 * The proposal is placed at the wiki of management top-level project.
 * The project office drafts a declaration. The declaration is a short email message sent by the project office to the openETCS participants stating that X is proposing project Y at openETCS. The declaration has the following form: 
