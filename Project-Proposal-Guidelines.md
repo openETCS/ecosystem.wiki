@@ -27,7 +27,7 @@ Naming is a challenging issue. In order to provide a consistent name, projects m
 
 ## Clear, Concise, and Understandable Proposal
 
-The next step in establishing a new project at Eclipse is to contact the ecosystem project (EP; email ep@openetcs.com) and work towards a clear, concise, and understandable Proposal.
+The next step in establishing a new project at openETCSis to contact the project office (project office; email projectoffice@openetcs.com) and work towards a clear, concise, and understandable Proposal.
 
 The Proposal includes:
 
@@ -47,7 +47,7 @@ Past proposals are available at the [proposals page](Project-Proposals).
 ## Proposal File Format and Submission
 
 The proposal itself is a github wiki page [(please use this template we provide)](Project-Proposal-Template). This template is annotated with information and help; we suggest that you start there.
-Proposals must be emailed to ep@openetcs.com.
+Proposals must be emailed to projectoffice@openetcs.com.
 ## Mentors
 
 New projects (i.e., incubating projects) at openETCS require the supervision of at least two Mentors. The proposal can be posted prior to selecting mentors, but it cannot have a Creation Review without mentors. Thus it behooves the proposers to begin finding mentors as early as possible.
@@ -58,14 +58,14 @@ Mentors are members of the Architecture Council and the Mentoring Board, i.e. al
 
 After the ecosystem project receives and agrees the proposal is ready to post, the following steps are taken:
 
-* The proposal is placed at the wiki of the ecosystem project (EP).
-* The EP drafts a declaration. The declaration is a short email message sent by the EP to the openETCS participants stating that X is proposing project Y at openETCS. The declaration has the following form: 
+* The proposal is placed at the wiki of management top-level project.
+* The project office drafts a declaration. The declaration is a short email message sent by the project office to the openETCS participants stating that X is proposing project Y at openETCS. The declaration has the following form: 
 
 We are notifying the openECTS community of the intent of Person P (Company Q) to propose the XYZ Project as a incubator.
 Questions and discussions of the community are posted to proposal@openetcs.com
 
 A brief description of the project is below. A draft project proposal has been posted here (link)
-* The EP sends you an email reminding you to read and implement the Guidelines for the Proposal Phase 
+* The project office sends you an email reminding you to read and implement the Guidelines for the Proposal Phase 
 
 ## Legal Paperwork to Start Now
 
@@ -84,4 +84,4 @@ Provide updates to your proposal to the ecosystem project.
 
 Proposals that languish for more than three months will be withdrawn by the ecosystem project.
 
-When you are ready to create the project, inform the EP. The proposal document itself can serve as the "Creation document" for the Creation Review.
+When you are ready to create the project, inform the project office. The proposal document itself can serve as the "Creation document" for the Creation Review.
