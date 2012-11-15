@@ -1,0 +1,1 @@
+This page describes how to deal with proposals
