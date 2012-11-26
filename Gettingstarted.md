@@ -10,11 +10,13 @@ Toplevel projects can have several sub projects, e.g. for tasks of the work pack
 * [Project Office](mailto:projectoffice@openetcs.org):  Please contact the Project Office for general questions regarding openETCS and to get access to private repositories
 * [Help Desk](mailto:helpdesk@openetcs.org):  Please the Help Desk for general questions regarding the openETCS infratructure
 
- 
+## Communication
+The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here]() how to join a mailing list.
 
-## The first steps
-1. Communication
-The most important step is to get in contact with the right people. 
-2. Projects
-3. Repositories
-4. Contributing
+## Accessing project resources
+
+## Contributing
+
+## Becoming a committer
+
+## Creating a new project
