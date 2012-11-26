@@ -11,9 +11,16 @@ Toplevel projects can have several sub projects, e.g. for tasks of the work pack
 * [Help Desk](mailto:helpdesk@openetcs.org):  Please the Help Desk for general questions regarding the openETCS infratructure
 
 ## Communication
-The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) how to join a mailing list and [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) for a list of all mailing lists.
+The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) how to join a mailing list and [here](https://github.com/openETCS/ecosystem/wiki/Mailing-Lists) for a list of all mailing lists.
 
 ## Accessing project resources
+Once you know the project you are interested in, you might want to access the resources of this project. Every project maintains a GIT repository and a wiki. In openETCS all project's repositories and wikis are public (read access). However, during the initialization some repositories are only accessible for members of the ITEA consortium. Therefore you need to get read access to the repository. You will need a GitHub Account to access these kind of repositories. After you identified the project you want to get access to, please send a mail to the project office including:
+
+* Your full name
+* Your affiliation
+* If you are unknown to the project: the responsible person for openETCS within your organization
+* Your GitHub Account name
+* The name of the project you want to get read access to
 
 ## Contributing
 
