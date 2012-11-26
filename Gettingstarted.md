@@ -2,7 +2,8 @@ The goal of this page is to provide a path thru the existing documentation helpi
 
 ## The organizational structure
 
-openETCS is organized in several projects. Initially there is one top-level project for every work package. These toplevel projects can have several sub projects, e.g. for tasks of the work package. There is at least one mailing list for every project. All openETCS projects are listed here. However, not all 
+openETCS is organized in several projects. Initially there is one top-level project for every work package. These projects are named after the topic of the WP, e.g the WP3a project is named "toolchain". 
+Toplevel projects can have several sub projects, e.g. for tasks of the work package. There is at least one mailing list for every project. All openETCS projects are listed here. However, not all 
 
 ## The first steps
 1. Communication
