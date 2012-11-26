@@ -11,7 +11,7 @@ Toplevel projects can have several sub projects, e.g. for tasks of the work pack
 * [Help Desk](mailto:helpdesk@openetcs.org):  Please the Help Desk for general questions regarding the openETCS infratructure
 
 ## Communication
-The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) how to join a mailing list and [here](https://github.com/openETCS/ecosystem/wiki/Mailing-Lists) for a list of all mailing lists.
+The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) how to join a mailing list and [here](https://github.com/openETCS/ecosystem/wiki/Mailing-Lists) for a list of all mailing lists. In any case you should join the mailing list: announcement@openetcs.org
 
 ## Accessing project resources
 Once you know the project you are interested in, you might want to access the resources of this project. Every project maintains a GIT repository and a wiki. In openETCS all project's repositories and wikis are public (read access). However, during the initialization some repositories are only accessible for members of the ITEA consortium. Therefore you need to get read access to the repository. You will need a GitHub Account to access these kind of repositories. After you identified the project you want to get access to, please send a mail to the project office including:
@@ -31,3 +31,4 @@ Once you are participating in a project, you might want to contribute changes to
 If you continuously contribute to a project, the existing committers might elect you to be a committer, too. Committers have write-access to the projects repository. To become a committer, you will need to sign a committer agreement. Please get familiar with the [openETCS Development Process](https://github.com/openETCS/ecosystem/wiki/openETCS-Development-Process) to learn how to become a committer.
 
 ## Creating a new project
+If you are working on a sub-task it might make sense to create a new project as a sub-project of the top-level project you are involved in. Please refer [this documentation](https://github.com/openETCS/ecosystem/wiki/Project-Proposal-Guidelines) how to propose a new project.
