@@ -6,9 +6,9 @@ openETCS is organized in several projects. Initially there is one top-level proj
 Toplevel projects can have several sub projects, e.g. for tasks of the work package. There is at least one mailing list for every project. All openETCS projects are listed [here](http://openetcs.org/projects/). 
 
 ## Getting help
-There are two
-* [Project Office](mailto:projectoffice@openetcs.org)Please contact the Project Office for general questions regarding openETCS and to get access to private repositories
-    <li><a href="mailto:helpdesk@openetcs.org">Help Desk</a><br/>Please the Help Desk for general questions regarding the openETCS infratructure</li>
+
+* [Project Office](mailto:projectoffice@openetcs.org):  Please contact the Project Office for general questions regarding openETCS and to get access to private repositories
+* [Help Desk](mailto:helpdesk@openetcs.org):  Please the Help Desk for general questions regarding the openETCS infratructure
 
  
 
