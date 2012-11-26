@@ -22,7 +22,7 @@ Once you know the project you are interested in, you might want to access the re
 * Your GitHub Account name
 * The name of the project you want to get read access to
 
-Once you are notified, that your are added to the project you can access the wiki and the issue tracker using GitHub. You can also clone the project's repository. You a free to use any kind of Git client.
+Once you are notified, that your are added to the project you can access the wiki and the issue tracker using GitHub. You can also clone the project's repository. You a free to use any kind of Git client. If you want to use SmartGit, the openETCS project can offer a license for you (to be used for the project only). Please contact the help desk to get this license.
 
 ## Contributing
 
