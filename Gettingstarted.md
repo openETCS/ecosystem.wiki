@@ -11,7 +11,7 @@ Toplevel projects can have several sub projects, e.g. for tasks of the work pack
 * [Help Desk](mailto:helpdesk@openetcs.org):  Please the Help Desk for general questions regarding the openETCS infratructure
 
 ## Communication
-The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here]() how to join a mailing list.
+The most important step is to get in contact with the right people. Every project maintains a mailing list. You should join on the mailing list of the projects you are interested in. Please see [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) how to join a mailing list and [here](https://github.com/openETCS/ecosystem/wiki/Infrastructure) for a list of all mailing lists.
 
 ## Accessing project resources
 
