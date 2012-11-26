@@ -25,7 +25,7 @@ Once you know the project you are interested in, you might want to access the re
 Once you are notified, that your are added to the project you can access the wiki and the issue tracker using GitHub. You can also clone the project's repository. You a free to use any kind of Git client. If you want to use SmartGit, the openETCS project can offer a license for you (to be used for the project only). Please contact the help desk to get this license.
 
 ## Contributing
-Once you are participating in a project, you might want to contribute changes to it's project resources. Only committer are allowed to directly push to the repository. If you are not an committer yet, you can do a contribution. This means to submit the changes you want to apply to the project and one of its committers need to apply these changes to the repository.
+Once you are participating in a project, you might want to contribute changes to it's project resources. Only committer are allowed to directly push to the repository. If you are not an committer yet, you can do a contribution. This means to submit the changes you want to apply to the project and one of its committers need to apply these changes to the repository. If you want to do a contribution, please follow [these guidelines](https://github.com/openETCS/ecosystem/wiki/Contribution-Guidelines).
 
 ## Becoming a committer
 
