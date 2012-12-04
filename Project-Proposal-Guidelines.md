@@ -27,7 +27,7 @@ Naming is a challenging issue. In order to provide a consistent name, projects m
 
 ## Clear, Concise, and Understandable Proposal
 
-The next step in establishing a new project at openETCSis to contact the project office (project office; email projectoffice@openetcs.com) and work towards a clear, concise, and understandable Proposal.
+The next step in establishing a new project at openETCSis to contact the project office (project office; email projectoffice@openetcs.org) and work towards a clear, concise, and understandable Proposal.
 
 The Proposal includes:
 
@@ -38,7 +38,7 @@ The Proposal includes:
 * Why openETCS? The proposal should provide some discussion of why openETCS is the right place for the project to live. What do you expect to gain by having your project at openETCS? What value does the project provide to the openETCS community and eco-system?
 * Resources committed. openETCS is a place for active projects, not a place for dumping unwanted code or document. openETCS projects involve substantial on-going development activity. Thus proposals should be convincing about the resources that are being brought to the project in addition to any initial code contribution. The proposal should include a list of interested and committed persons and companies and their affiliations, but should not include corporate or group logos.
 * Vendor neutral. openETCSis place for vendor neutral projects which includes being operating system agnostic. If, as is usually the case, the proposal is coming from a single company, the proposal should explain how the resulting project will be vendor neutral. Similarly, the proposal should explain away any operating system dependencies.
-* Mailinglist for discussion. Please see the [infrastruture page](Infrastructure) how to join a mailing list. All questions and comments about a proposal are posted to proposal@openetcs.com and are therefore visible to the community. All initial committers as well as the proposed project leads must be activly participate in this mailing list.
+* Mailinglist for discussion. Please see the [infrastruture page](Infrastructure) how to join a mailing list. All questions and comments about a proposal are posted to proposal@openetcs.org and are therefore visible to the community. All initial committers as well as the proposed project leads must be activly participate in this mailing list.
 
 ## Previous Proposals to Emulate
 
@@ -47,7 +47,7 @@ Past proposals are available at the [proposals page](Project-Proposals).
 ## Proposal File Format and Submission
 
 The proposal itself is a github wiki page [(please use this template we provide)](Project-Proposal-Template). This template is annotated with information and help; we suggest that you start there.
-Proposals must be emailed to projectoffice@openetcs.com.
+Proposals must be emailed to projectoffice@openetcs.org.
 ## Mentors
 
 New projects (i.e., incubating projects) at openETCS require the supervision of at least two Mentors. The proposal can be posted prior to selecting mentors, but it cannot have a Creation Review without mentors. Thus it behooves the proposers to begin finding mentors as early as possible.
@@ -62,7 +62,7 @@ After the project office receives and agrees the proposal is ready to post, the 
 * The project office drafts a declaration. The declaration is a short email message sent by the project office to the openETCS participants stating that X is proposing project Y at openETCS. The declaration has the following form: 
 
 We are notifying the openECTS community of the intent of Person P (Company Q) to propose the XYZ Project as a incubator.
-Questions and discussions of the community are posted to proposal@openetcs.com
+Questions and discussions of the community are posted to proposal@openetcs.org
 
 A brief description of the project is below. A draft project proposal has been posted here (link)
 * The project office sends you an email reminding you to read and implement the Guidelines for the Proposal Phase 
