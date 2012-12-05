@@ -19,12 +19,20 @@ The following individuals are proposed as initial committers to the project:
 * Committer 2, Affiliation, Committer 2 has significant knowledge in the area of this project. S/he will contribute to the XXX functionality in this new project. 
 
 We welcome additional committers and contributions.
-## Mentors
+## Domain Mentors
 
 The following members will mentor this project:
 
 * Mentor 1
 * Mentor 2
+
+## Process Mentors
+
+The following members will mentor this project:
+
+* Mentor 1
+* Mentor 2
+
 
 ## Interested Parties
 The following individuals, organisations, companies and projects have expressed interest in this project:
