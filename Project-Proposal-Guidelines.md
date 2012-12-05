@@ -51,8 +51,7 @@ Proposals must be emailed to projectoffice@openetcs.org.
 ## Mentors
 
 New projects (i.e., incubating projects) at openETCS require the supervision of at least two Mentors. The proposal can be posted prior to selecting mentors, but it cannot have a Creation Review without mentors. Thus it behooves the proposers to begin finding mentors as early as possible.
-
-Mentors are members of the Architecture Council and the Mentoring Board, i.e. all WP leaders, all task leaders and all project leads.
+There are two types of Mentors, domain mentors and process mentors. A domain mentor should be familiar with the domain aspects of the project. The process mentor should be familiar with the openETCS development process.
 
 ## Posting and Declaration
 
