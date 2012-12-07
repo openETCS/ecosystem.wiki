@@ -10,3 +10,5 @@ This document describes the openETCS development process and provides links to r
 * [IP Policy](IP-Policy)
 
 ##Internal Processes of the project office
+
+* [Proposal Process](Proposal-Process)
