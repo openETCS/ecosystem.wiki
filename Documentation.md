@@ -8,3 +8,5 @@ This document describes the openETCS development process and provides links to r
 
 ##Intelectual Properties
 * [IP Policy](IP-Policy)
+
+##Internal Processes of the project office
