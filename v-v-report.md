@@ -49,6 +49,7 @@ We welcome additional committers and contributions.
 
 The following members will mentor this project:
 
+* Klaus-Ruediger Hase - DB Netz AG
 * Jean Louis Boulanger - CERTIFER 
 * Gino Di Mambro - ITALCERTIFER  (requested)
 * Norbert Schäfer AEbt  (requested)
