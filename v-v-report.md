@@ -20,12 +20,7 @@ All safety principles followed in the development process will be described alon
 In openETCS an innovative approach is followed bv validating and verifying a software developed with an openProof methodology. This ins unique in railway, therefore softwares and tools will be investigated in detail.
 
 ## Initial Contributions
-Modells and software to be verified
-Toolchain documentation
-Software documentation
-Software Quality Assurance Plan
-V&V plans
-V&V reports
+none
 
 ## Legal Issues
 The resulting plan and methodology report will be subject to the openETCS license policy. Details concerning the licening issue will be defined corresponding to the content. The report will be put on github in the "validation" repository of the openETCS project.
