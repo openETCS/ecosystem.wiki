@@ -23,7 +23,7 @@ In openETCS an innovative approach is followed bv validating and verifying a sof
 none
 
 ## Legal Issues
-The resulting plan and methodology report will be subject to the openETCS license policy. Details concerning the licening issue will be defined corresponding to the content. The report will be put on github in the "validation" repository of the openETCS project.
+All results will be published under the openETCS policy.
 
 ## Project Leads
 * Hansjörg Manz (TU BS)
