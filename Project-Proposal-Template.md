@@ -2,7 +2,7 @@ NOTE: This template can be downloaded [here](https://github.com/openETCS/ecosyst
 ##Proposal
 The [NewProjectName] project is a proposed open source project under the [ContainerProjectName] Container Project (WP1, WP1, ..).
 
-This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
+This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.org.
 ## Background
 ## Scope
 ## Description
