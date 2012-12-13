@@ -1,5 +1,5 @@
 ##Proposal
-The [Task 4.4: Verification of the tools and processes] project is a proposed open source project under the [Validation & Verification Strategy] Container Project (WP4).
+The vvreport (Task 4.4: Verification of the tools and processes) project is a proposed open source project under the [Validation & Verification Strategy] Container Project (WP4).
 
 This proposal (as defined in the openETCS Development Process) is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.org.
 ## Background
