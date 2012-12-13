@@ -9,3 +9,6 @@
 * Push the changes to the new project's wiki
 * Create two teams, one for read access, one for committers of the new project
 * Add all initial committers
+* Create a mailing list with the name of the project
+* Add all initial committers to the mailing list
+* Send welcome message to the mailing list
