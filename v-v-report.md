@@ -1,5 +1,5 @@
 ##Proposal
-The vvreport (Task 4.4: Verification of the tools and processes) project is a proposed open source project under the [Validation & Verification Strategy] Container Project (WP4).
+The [Task 4.4: Verification of the tools and processes] project is a proposed open source project under the [Validation & Verification Strategy] Container Project (WP4).
 
 This proposal (as defined in the openETCS Development Process) is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.org.
 ## Background
@@ -20,10 +20,15 @@ All safety principles followed in the development process will be described alon
 In openETCS an innovative approach is followed bv validating and verifying a software developed with an openProof methodology. This ins unique in railway, therefore softwares and tools will be investigated in detail.
 
 ## Initial Contributions
-none
+Modells and software to be verified
+Toolchain documentation
+Software documentation
+Software Quality Assurance Plan
+V&V plans
+V&V reports
 
 ## Legal Issues
-All results will be published under the openETCS policy.
+The resulting plan and methodology report will be subject to the openETCS license policy. Details concerning the licening issue will be defined corresponding to the content. The report will be put on github in the "validation" repository of the openETCS project.
 
 ## Project Leads
 * Hansjörg Manz (TU BS)
@@ -33,22 +38,25 @@ All results will be published under the openETCS policy.
 
 The following individuals are proposed as initial committers to the project:
 
-
-* Marielle Petit-Doche - Systerel (marielle.petit-doche@systerel.fr)
-* Marc Behrens - DLR (marc.behrens@dlr.de)
-* Merlin Pokam - AEbt (merlin.pokam@aebt.de)
+* Marielle Petit-Doche, Pauline Humbert - Systerel
+* Marc Behrens - DLR
+* Merlin Pokam – Aebt
+* Begoña Laibarra, Jaine Paniagua - SQS
 
 We welcome additional committers and contributions.
 
-## Mentors
 
-The following members will mentor this project:
+## Domain Mentors
+* Jean Louis Boulanger - CERTIFER
+* Gino Di Mambro - ITALCERTIFER (requested)
+* Norbert Schäfer AEbt (requested)
+* Ulrich Wiescholek – EisenbahnCert (requested)
 
-* Klaus-Ruediger Hase - DB Netz AG
-* Jean Louis Boulanger - CERTIFER 
-* Gino Di Mambro - ITALCERTIFER  (requested)
-* Norbert Schäfer AEbt  (requested)
-* Ulrich Wiescholek - EisenbahnCert (requested)
+
+## Process Mentors
+** Dr. Klaus-Rüdiger Hase
+** Dr. Jonas Helming
+** Dr. Michael Jastram
 
 ## Interested Parties
 The following individuals, organisations, companies and projects have expressed interest in this project:
