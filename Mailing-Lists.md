@@ -508,7 +508,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>  All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
@@ -544,7 +544,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>   All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
@@ -580,7 +580,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>  All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
@@ -616,7 +616,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>   All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
@@ -652,7 +652,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>   All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
@@ -688,7 +688,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>  All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
@@ -724,7 +724,7 @@ ul
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   send mail?:</span></b><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
-  color:black'>   Anybody </span></p>
+  color:black'>   All mailing list members. </span></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
   </span></b><a
