@@ -1,7 +1,7 @@
 ##Proposal
 The [Task 2.1.1: Methodology Report] project is a proposed open source project under the [Requirements for Open Proof] Container Project (WP2).
 
-This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
+This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.org.
 ## Background
 The development of openETCS shall be done based on the best available modelling methodologies. To reach this, in WP 2 the requirements for open proof shall be assessed. Therefore in task 2.1 the State of the art needs to be derived. This task will deliver a report of the state of the art describing existing methodologies and standards. This report is currently written.
 ## Scope
