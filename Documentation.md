@@ -13,3 +13,4 @@ This document describes the openETCS development process and provides links to r
 
 * [Proposal Process](Proposal-Process)
 * [Create Repositories](Create-Repositories)
+* [Update Project Descriptions](Website-Documentation)
