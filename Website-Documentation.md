@@ -14,6 +14,12 @@ The folder contains three *JSON* files:
 	- can be used to add additional descriptions to the project like "incubating" or "parent"
 - **repo-description-merged.json**
 	- both *repo-description-github.json* and *repo-description-additions.json* are merged into this file which is then used to display the project information on the website. If something changes in *repo-description-additions.json*, this file must be updated. Below is a detailed explanation of how to update this file and display the project information on the website.
+
+### Update list of repositories
+
+To update the list of repositories from GitHub (e.g. after adding a new project) execute:
+curl -k -u "JonasHelming" https://api.github.com/orgs/openetcs/repos > result.txt
+Afterwards, copy the content of "result.txt" to repo-description-github.json
 	
 ### Add additional project information
 
@@ -51,4 +57,3 @@ Now the file *repo-description-merged.json* needs to be updated. To do so, open 
 After copying the generated data, return to github.com and open the file *repo-description-merged.json*. Replace the old content by the newly generated data and hit **Commit Changes**.
 
 The project data on http://openetcs.org/projects/ should now be updated.
-
