@@ -12,4 +12,4 @@
 * Create a mailing list with the name of the project
 * Add all initial committers to the mailing list
 * Send welcome message to the mailing list
-* Update the project list on the website, see (Website-Documentation)[here]
+* Update the project list on the website, see [here](Website-Documentation)
