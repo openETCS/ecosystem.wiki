@@ -18,7 +18,9 @@ The folder contains three *JSON* files:
 ### Update list of repositories
 
 To update the list of repositories from GitHub (e.g. after adding a new project) execute:
-curl -k -u "JonasHelming" https://api.github.com/orgs/openetcs/repos > result.txt
+
+`curl -k -u "JonasHelming" https://api.github.com/orgs/openetcs/repos > result.txt`
+
 Afterwards, copy the content of "result.txt" to repo-description-github.json
 	
 ### Add additional project information
