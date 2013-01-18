@@ -9,5 +9,6 @@ To submit a project proposal, please follow [these guidelines](Project-Proposal-
 [WP2: Methodology Report](ProposalMethodologyReport)
 
 [WP4: vv Report](https://github.com/openETCS/ecosystem/wiki/v-v-report)
+
 [WP3b: Model Evaluation Proposal](EvaluationProposal)
 ## Declined Proposals
