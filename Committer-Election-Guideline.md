@@ -1,4 +1,4 @@
-A new committer has to be nomininated by an existing committer. Therefore the existing committer creates a issue in the project's issue tracker named "Committer Vote for <Name of Committer>". In the description the existing committer describes, why the new committer is nominated, for example existing contributions to the project or planned future participation are described. After the nominations all existing committers are requested to vote by commenting on the issue:
+A new committer has to be nomininated by an existing committer. Therefore the existing committer creates an issue in the project's issue tracker named "Committer Vote for _Name of Committer_". In the description the existing committer describes, why the new committer is nominated, for example existing contributions to the project or planned future participation are described. After the nominations all existing committers are requested to vote by commenting on the issue:
 
 * +1 for acceptance
 * 0 if the committer does not have an opinion, e.g. if the nominated committer is unknown
