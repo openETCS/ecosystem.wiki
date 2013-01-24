@@ -1,6 +1,7 @@
 This document describes the openETCS development process and provides links to related guidelines:
 * [openECTS Development Process](openETCS-Development-Process)
 * [Contribution Guidelines](Contribution-Guidelines)
+* [How to use the openETCS LaTeX template](LatexHowto)
 
 ##Proposal Phase
 * [Proposal Guidelines](Project-Proposal-Guidelines)
