@@ -1,2 +1,4 @@
 ## Recieve Proposal
-The project office (PO) recieves a proposal. It checks whether the basic criteria for a proposal are fulfilled:
+The project office (PO) recieves a proposal. It checks whether the basic criteria for a proposal are fulfilled, e.g. if there are mentors, initial committers etc., see [here](Project-Proposal-Guidelines).
+If somethings needs to be corrected, the PO notifies the submitter and recieves an updated proposal. If the proposal is ready to be posted, the PO adds the proposal n the ecosystem wiki under "open proposals" and notifies the announcement list according to [the proposal guidelines](Project-Proposal-Guidelines).
+The PO schedules an informal review, preferable in a WP telco. If nobody dis agrees, the proposal is accepted and the project can be created.
