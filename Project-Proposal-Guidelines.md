@@ -57,7 +57,7 @@ There are two types of Mentors, domain mentors and process mentors. A domain men
 
 After the project office receives and agrees the proposal is ready to post, the following steps are taken:
 
-* The proposal is placed at the wiki of management top-level project.
+* The proposal is placed at the wiki of ecosystem top-level project.
 * The project office drafts a declaration. The declaration is a short email message sent by the project office to the openETCS participants stating that X is proposing project Y at openETCS. The declaration has the following form: 
 
 We are notifying the openECTS community of the intent of Person P (Company Q) to propose the XYZ Project as a incubator.
