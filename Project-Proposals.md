@@ -1,6 +1,7 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
+[WP4: Identification Of Tools And Profile Usage](https://github.com/openETCS/ecosystem/wiki/WP4:-Identification-Of-Tools-And-Profile-Usage)
 
 [WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
 
