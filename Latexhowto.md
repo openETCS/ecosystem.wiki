@@ -10,4 +10,10 @@ LaTeX files can be versioned well with git, PDF file cannot as they are binary. 
 To create a downloadable PDF in a certain state, people can refer to, create a new folder in the directory of the LaTeX file named "releases". And copy the state you want to publich into this folder. In this case you shouls add a version number to the file name and never change it again.
 
 # How to review a Document
-Before you start a review there should be a committer, who is responible to accept all contributions. 
+Before you start a review there should be a committer, who is responsible to accept all contributions.
+There are three ways to give feedback:
+* Create a issue in the issue tracker: For general comments to the document under review or to state things which are missing
+* FIXME Annotation: For comments, which relate to certain paragraph, where you do not provide a solution
+* Change the document: To make a proposal how to change the document. If your change needs explanation, please add a comment.
+
+In all cases the change can be discussed online, either as a comment on the issue or as a comment on the pull request. The responsible committer is requested to accept pull request, once they are agreed on. Issues should be ssigned to someone who resolves them.
