@@ -21,3 +21,5 @@ Additionally there are several rules you should follow to make the use of pull r
 * Avoid structural changes in a document. The more lines you change, the harder the merge will be. Adding some lines in a document is easy, moving a paragraph a little bit harder and finally reformating all lines almost produces a new document for git.
 
 * Become a committer. If you frequently contribute to a document, please consider to become a [committer on the project](Committer-Election-Guideline).
+
+* Don't fork a fork: This makes pull requests hard to handle
