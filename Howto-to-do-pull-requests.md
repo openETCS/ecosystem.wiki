@@ -4,7 +4,8 @@ If you want to contribute to a repository, you do not have write access to, you 
 
 [How to file a pull request](https://help.github.com/articles/using-pull-requests)
 
-Please also follow the [contribution guidelines](Contribution-Guidelines)
+Please also follow the [contribution guidelines](Contribution-Guidelines).
+
 Additionally there are several rules you should follow to make the use of pull request efficient and most important easily allow committers to accept your pull request:
 
 * Keep pull requests as samll as possible. A committer has to review and understand all changes done in a pull request. If you combine several tasks into one pull request, the committer has no way to unerstand the single changes. As an example, if you want to review two different documents, file one pull request for each one.
