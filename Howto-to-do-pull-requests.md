@@ -4,6 +4,7 @@ If you want to contribute to a repository, you do not have write access to, you 
 
 [How to file a pull request](https://help.github.com/articles/using-pull-requests)
 
+Please also follow the [contribution guidelines](Contribution-Guidelines)
 Additionally there are several rules you should follow to make the use of pull request efficient and most important easily allow committers to accept your pull request:
 
 * Keep pull requests as samll as possible. A committer has to review and understand all changes done in a pull request. If you combine several tasks into one pull request, the committer has no way to unerstand the single changes. As an example, if you want to review two different documents, file one pull request for each one.
@@ -18,4 +19,4 @@ Additionally there are several rules you should follow to make the use of pull r
 
 * Avoid structural changes in a document. The more lines you change, the harder the merge will be. Adding some lines in a document is easy, moving a paragraph a little bit harder and finally reformating all lines almost produces a new document for git.
 
-* Become a committer. If you frequently contribute to a document, please consider to become a [committer on the project].
+* Become a committer. If you frequently contribute to a document, please consider to become a [committer on the project](Committer-Election-Guideline).
