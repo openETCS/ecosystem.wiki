@@ -37,9 +37,17 @@ Merlin Pokam (AeBT)
 
 ## Committers
 
-The following individuals are proposed as initial committers to the project:
+* edgarmueller 
+* kaseroni
+* KlausRuedigerHase 
+* MarcBehrens
+* MERCEmentre
+* MerlinPokam
+* pfjauquet
+* RousseauM
+* sbaro
+* stanpinte
 
-same as committers to requirements project
 
 ## Mentors
 
