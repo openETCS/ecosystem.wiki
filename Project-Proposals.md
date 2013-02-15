@@ -5,7 +5,7 @@ To submit a project proposal, please follow [these guidelines](Project-Proposal-
 
 [WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
 
-[WP2: CENELEC compliance report] [https://github.com/openETCS/ecosystem/wiki/Proposal-CENELEC-compliance-report]
+[WP2: CENELEC compliance report] (https://github.com/openETCS/ecosystem/wiki/Proposal-CENELEC-compliance-report)
 
 ## Accepted Proposals
 [WP2: Methodology Report](ProposalMethodologyReport)
