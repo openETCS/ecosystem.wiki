@@ -1,1 +1,1 @@
-This page has moved [here](https://github.com/openETCS/WP3a/wiki/WP3a-Meeting-Minutes)
+This page has moved [here](https://github.com/openETCS/toolchain/wiki/WP3a-Meeting-Minutes)
