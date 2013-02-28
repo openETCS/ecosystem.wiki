@@ -1,7 +1,7 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
-[WP4: Identification Of Tools And Profile Usage](https://github.com/openETCS/ecosystem/wiki/WP4:-internal-assessment)
+[WP4: Internal Assessor](https://github.com/openETCS/ecosystem/wiki/WP4:-internal-assessment)
 
 [WP4: Identification Of Tools And Profile Usage](https://github.com/openETCS/ecosystem/wiki/WP4:-Identification-Of-Tools-And-Profile-Usage)
 
