@@ -1,6 +1,8 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
+[WP7: Eclipse Platform Evaluation] (https://gist.github.com/openETCSTest/84f75c5661de247efedf)
+
 [WP4: Internal Assessor](https://github.com/openETCS/ecosystem/wiki/WP4:-internal-assessment)
 
 [WP4: Identification Of Tools And Profile Usage](https://github.com/openETCS/ecosystem/wiki/WP4:-Identification-Of-Tools-And-Profile-Usage)
