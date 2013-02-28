@@ -1,7 +1,7 @@
 ##Proposal
 The ERTMSFormalSpecs project is a proposed open source project under the OpenETCS Container Project (WP3).
 
-This proposal is in the Project Proposal Phase (as defined in the OpenETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the OpenETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
+This proposal is in the Project Proposal Phase (as defined in the OpenETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the OpenETCS community. Please send all feedback to this mailing list proposal@openetcs.org.
 
 ## Background
 
