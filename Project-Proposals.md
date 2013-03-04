@@ -1,20 +1,23 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
+[WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
+
+## Accepted Proposals
+
+[WP2: Methodology Report](ProposalMethodologyReport)
+
+[WP4: vv Report](https://github.com/openETCS/ecosystem/wiki/v-v-report)
+
+[WP3b: Model Evaluation Proposal](EvaluationProposal)
+
 [WP7: Eclipse Platform Evaluation] (https://gist.github.com/openETCSTest/84f75c5661de247efedf)
 
 [WP4: Internal Assessor](https://github.com/openETCS/ecosystem/wiki/WP4:-internal-assessment)
 
 [WP4: Identification Of Tools And Profile Usage](https://github.com/openETCS/ecosystem/wiki/WP4:-Identification-Of-Tools-And-Profile-Usage)
 
-[WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
-
 [WP2: CENELEC compliance report] (https://github.com/openETCS/ecosystem/wiki/Proposal-CENELEC-compliance-report)
 
-## Accepted Proposals
-[WP2: Methodology Report](ProposalMethodologyReport)
 
-[WP4: vv Report](https://github.com/openETCS/ecosystem/wiki/v-v-report)
-
-[WP3b: Model Evaluation Proposal](EvaluationProposal)
 ## Declined Proposals
