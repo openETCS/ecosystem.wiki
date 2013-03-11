@@ -1,11 +1,11 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
-[WP1: government project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
-
 [WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
 
 ## Accepted Proposals
+
+[WP1: government project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
 
 [WP2: Methodology Report](ProposalMethodologyReport)
 
