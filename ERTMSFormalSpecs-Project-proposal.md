@@ -125,7 +125,7 @@ The following individuals, organisations, companies and projects have expressed 
 * Guillaume Pottier, guillaume.pottier@sncf.fr, SNCF
 * François Bustany, francois.bustany@systerel.fr, Systerel
 * Ralf Pinger, ralf.pinger@siemens.com, Siemens
-* ...
+* Frank Golatowski, Uni Rostock
 
 ## Project Scheduling
 
