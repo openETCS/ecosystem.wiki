@@ -5,7 +5,7 @@ To submit a project proposal, please follow [these guidelines](Project-Proposal-
 
 ## Accepted Proposals
 
-[WP1: government project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
+[WP1: governance project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
 
 [WP2: Methodology Report](ProposalMethodologyReport)
 
