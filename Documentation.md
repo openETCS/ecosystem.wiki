@@ -5,6 +5,7 @@ This document describes the openETCS development process and provides links to r
 * [How to use the openETCS LaTeX template](LatexHowto)
 * [To to use pull requests](Howto to do pull requests)
 * [openETCS Calendar](Howto to use the openETCS calendar)
+* [Useful Tools](Useful-Tools)
 
 ##Proposal Phase
 * [Proposal Guidelines](Project-Proposal-Guidelines)
