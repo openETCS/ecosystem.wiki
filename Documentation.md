@@ -4,6 +4,7 @@ This document describes the openETCS development process and provides links to r
 * [Committer Election Guideline](Committer-Election-Guideline)
 * [How to use the openETCS LaTeX template](LatexHowto)
 * [To to use pull requests](https://help.github.com/articles/fork-a-repo)
+* [How to create forks](Fork-tutorial)
 * [openETCS Calendar](Howto to use the openETCS calendar)
 * [Useful Tools](Useful-Tools)
 
