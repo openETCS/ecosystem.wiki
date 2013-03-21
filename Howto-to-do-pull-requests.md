@@ -1,6 +1,6 @@
 If you want to contribute to a repository, you do not have write access to, you can create a fork of the repository and use pull requests to ask existing committers to accept your changes. A general technical introduction how to fork and create a pull request is provided by GitHub
 
-[How to fork a repository](https://help.github.com/articles/fork-a-repo)
+[How to fork a repository](Fork tutorial)
 
 [How to file a pull request](https://help.github.com/articles/using-pull-requests)
 
