@@ -1,5 +1,7 @@
 Please refer to this tutorial how to create a fork:
 
+[https://help.github.com/articles/fork-a-repo](https://help.github.com/articles/fork-a-repo)
+
 
 ## Deleting a fork ##
 
@@ -10,7 +12,7 @@ many more changes, it is probably better to try to become a committer than to
 file pull-requests).
 
 The steps needed to delete a repository are explained here:
-https://help.github.com/articles/deleting-a-repository
+[https://help.github.com/articles/deleting-a-repository](https://help.github.com/articles/deleting-a-repository)
 
 One should be aware that this is a general procedure to delete any repository
 and it not special for forked ones. Therefore, there are some warnings and
