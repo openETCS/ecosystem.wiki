@@ -1,3 +1,4 @@
+**Updated April 4th, 2013, Version 0.1**  
 openETCS is defined as an Open Source Project. To apply Open Source
 Licenses on any contributions to the project is a basic requirement for
 both, the funding and the grant of the ITEA2 label by the ITEA2 committee.
