@@ -3,6 +3,7 @@ The goal of the openETCS ecosystem project is to provide the development process
 * [Getting started at openETCS] (wiki/GettingStarted)
 * [Project Proposals](wiki/Project-Proposals)
 * [Documentation](wiki/Documentation)
++ [How to Review a Document **for review**] (https://github.com/openETCS/ecosystem/wiki/How-to-Review-a-Document-In-openETCS)
 * [Report a Bug or Issue](issues)
 * [Communication](wiki/Communication)
 * [Getting involved](wiki/Getting-Involved)
