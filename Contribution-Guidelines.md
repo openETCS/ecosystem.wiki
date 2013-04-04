@@ -1,3 +1,5 @@
+**(version 0.l, 05.04.2013)**
+
 Anyone who makes contributions to the openETCS website and to openETCS projects are considered to be Contributors. These Contributors submit contributions such as code, documentation, and other materials. Contributors, who are no committers on a certain project, do not have write access to the project infrastructure. Therefore, these contributions are accepted and applied by one of the projects committers. A Committer cannot always assume that contributed content can be freely used or redistributed. Therefore contributions need to be tracked, and a Contribution Questionaire has to be filled out.
 
 To make a contribution to a project, please follow these steps:
