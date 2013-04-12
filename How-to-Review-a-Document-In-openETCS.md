@@ -1,7 +1,7 @@
 # How to Review a Document in openETCS
 **(Version 0.1, April 4th 2013)**
 
-This short guideline is a praparation and extension  for the Quality Assurance Plan (QA-Pan) covering this critical topic in more detail.
+This short guideline is a preparation and extension  for the Quality Assurance Plan (QA-Pan) covering this critical topic in more detail.
 
 The guideline is in review in parallel with the QA guideline.
 
