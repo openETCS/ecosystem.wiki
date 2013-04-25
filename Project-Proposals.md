@@ -1,6 +1,8 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
+[WP1: Sub- System Requirements Specification (SRSS) proposal] (https://gist.github.com/BerndHekele/bd733478c5f58534523f)
+
 ## Accepted Proposals
 
 [WP1: governance project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
