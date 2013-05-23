@@ -42,14 +42,13 @@ Contra:
 This is a placeholder for any xml-based open document format
 
 Pro:
-* Tracebility
-* Requirements Management
+* Usability
+* Powerful mark up
+* Compatible with Git (not as good as LateX)
 
 Contra:
 
-* Commercial Tool
-* Not compatible with Git
-* Training required
+* Evaluation of different possibilities necessary
 
 
 #Mark Down (GitHub Wiki)
