@@ -14,6 +14,8 @@ Pro:
 Contra:
 * Usability
 
+Experienced Project Partners (Estimation): 60%
+
 #MS Office
 
 Pro:
@@ -25,6 +27,8 @@ Contra:
 * Commercial Tool
 * Not available for Linux
 * Not compatible with Git
+
+Experienced Project Partners (Estimation): 90%
 
 #Doors
 
@@ -38,6 +42,8 @@ Contra:
 * Not compatible with Git
 * Training required
 
+Experienced Project Partners (Estimation): 30%
+
 #Open Doc
 This is a placeholder for any xml-based open document format
 
@@ -50,6 +56,7 @@ Contra:
 
 * Evaluation of different possibilities necessary
 
+Experienced Project Partners (Estimation): 20%
 
 #Mark Down (GitHub Wiki)
 Pro:
@@ -62,3 +69,5 @@ Contra:
 * Creation of "printable" document requires additional work
 * No "document management" such as ToC, etc.
 * Doesn't scale for big documents
+
+Experienced Project Partners (Estimation): 40%
