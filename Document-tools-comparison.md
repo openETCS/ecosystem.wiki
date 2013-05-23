@@ -4,10 +4,62 @@ https://github.com/openETCS/ecosystem/issues/52
 
 #LateX
 
+Pro:
+* Powerful mark up
+* Transformable to almost everything
+* Compatible with Git versioning
+* Available for all platforms
+* Open Source tooling
+
+Contra:
+* Usability
+
 #MS Office
+
+Pro:
+* Powerful mark up
+* Usability
+
+Contra:
+
+* Commercial Tool
+* Not available for Linux
+* Not compatible with Git
 
 #Doors
 
+Pro:
+* Tracebility
+* Requirements Management
+
+Contra:
+
+* Commercial Tool
+* Not compatible with Git
+* Training required
+
 #Open Doc
+This is a placeholder for any xml-based open document format
+
+Pro:
+* Tracebility
+* Requirements Management
+
+Contra:
+
+* Commercial Tool
+* Not compatible with Git
+* Training required
+
 
 #Mark Down (GitHub Wiki)
+Pro:
+* Easy-to-use (no installation required)
+* Hyperlinking between pages
+* Fully versioned in Git
+
+Contra:
+
+* Creation of "printable" document requires additional work
+* No "document management" such as ToC, etc.
+* Doesn't scale for big documents
