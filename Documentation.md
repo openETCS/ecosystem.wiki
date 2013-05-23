@@ -7,6 +7,7 @@ This document describes the openETCS development process and provides links to r
 * [How to create forks](Fork-tutorial)
 * [openETCS Calendar](Howto to use the openETCS calendar)
 * [Useful Tools](Useful-Tools)
+* [Document Tools Comparison](Document Tools Comparison)
 
 ##Proposal Phase
 * [Proposal Guidelines](Project-Proposal-Guidelines)
