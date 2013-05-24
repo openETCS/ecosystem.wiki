@@ -19,6 +19,7 @@ Pro:
 Contra:
 * Usability could be better in some areas
 * Some "standard" features are not yet implemented (e.g. search/replace)
+* Experienced Project Partners (Estimation): 5%
 
 #LateX
 
