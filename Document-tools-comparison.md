@@ -2,6 +2,24 @@ This page discusses different available tools, which can be used to create texts
 Contributions to this document are welcome, comments can be made under this issue:
 https://github.com/openETCS/ecosystem/issues/52
 
+# ProR (part of Eclipse RMF)
+
+ProR is a tool for working with textual requirements.  It is comparable to a degree with DOORS and can exchange data with DOORS and other requirements tools, as it supports the open ReqIF exchange format (an OMG standard).  It supports all features that you would expect from a modern requirements tool like atomic requirements, typed attributes, linking, rich text, etc.
+
+Download at http://eclipse.org/rmf/pror/
+
+Pro:
+* Supports sophisticated requirements engineering features
+* Open Source
+* Uses an open file format (ReqIF)
+* Compatible with versioning systems (including git)
+* Available on all Platforms
+* Integration with model-based Eclipse tools very easy
+
+Contra:
+* Usability could be better in some areas
+* Some "standard" features are not yet implemented (e.g. search/replace)
+
 #LateX
 
 Pro:
