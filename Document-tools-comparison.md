@@ -4,7 +4,7 @@ https://github.com/openETCS/ecosystem/issues/52
 
 # ProR (part of Eclipse RMF)
 
-ProR is a tool for working with textual requirements.  It is comparable to a degree with DOORS and can exchange data with DOORS and other requirements tools, as it supports the open ReqIF exchange format (an OMG standard).  It supports all features that you would expect from a modern requirements tool like atomic requirements, typed attributes, linking, rich text, etc.
+ProR is a tool for working with textual requirements.  It is comparable to a degree with DOORS and can exchange data with DOORS and other requirements tools, as it supports the open ReqIF exchange format (an OMG standard).  It supports all features that you would expect from a modern requirements tool like atomic requirements, typed attributes, linking, rich text, etc.  Disclaimer: Michael Jastram is the Eclipse Project Lead of RMF.
 
 Download at http://eclipse.org/rmf/pror/
 
