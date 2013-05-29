@@ -21,6 +21,6 @@ To submit a project proposal, please follow [these guidelines](Project-Proposal-
 
 [WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
 
-[WP1: Sub- System Requirements Specification (SRSS) proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
+[WP1: Sub- System Requirements Specification (SRSS) proposal] (https://gist.github.com/BerndHekele/5b9bbaf71d69ebe1cb55)
 
 ## Declined Proposals
