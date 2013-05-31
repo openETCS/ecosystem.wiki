@@ -1,0 +1,1 @@
+This page describes, how to version artifacts, e.g. software tools, frameworks or documents
