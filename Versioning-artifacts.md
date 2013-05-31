@@ -1,7 +1,7 @@
 This page describes, how to version artifacts, e.g. software tools, frameworks or documents
 
 # Version numbering
-Versions consist of three numbers, e.g. "1.3.1". All digits start with a "0" for the first release. 
+Versions consist of three numbers, e.g. "1.3.1". All digits start with a "0" for the first release, so the first version is always "0.1.0". 
 The digits of a version number have the following meaning:
 major.minor.service.
 An increased number in one of the digits marks the corresponding type of release of an artifact, e.g a version increased from "1.0.1" to "1.0.2" marks a service release, while a version increased from "1.0.1" to "1.1.1" marks a minor release.
@@ -15,3 +15,5 @@ Only graduated projects are allowed to do releases starting with a "1" or higher
 
 # Process
 Versions should only be increased once in preparation of a release according to the versioning scheme. As
+
+# 
