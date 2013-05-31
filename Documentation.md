@@ -8,6 +8,7 @@ This document describes the openETCS development process and provides links to r
 * [openETCS Calendar](Howto to use the openETCS calendar)
 * [Useful Tools](Useful-Tools)
 * [Document Tools Comparison](Document Tools Comparison)
+* [Versioning Artifacts](Versioning Artifacts)
 
 ##Proposal Phase
 * [Proposal Guidelines](Project-Proposal-Guidelines)
