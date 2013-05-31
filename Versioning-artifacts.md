@@ -14,4 +14,4 @@ The three types of releases have the following meaning:
 Only graduated projects are allowed to do releases starting with a "1" or higher.
 
 # Process
-Versions should only be increased once in preparation of a release. 
+Versions should only be increased once in preparation of a release according to the versioning scheme. As
