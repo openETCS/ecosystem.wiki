@@ -34,9 +34,8 @@ A new document is created
 
 Repository Structure:
 
->/myDocument/myDocument.tex
-
->/myDocument/fileBelongingtoDocument.tex
+_/myDocument/myDocument.tex_
+_/myDocument/fileBelongingtoDocument.tex_
 
 
 
