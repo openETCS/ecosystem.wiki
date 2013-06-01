@@ -11,9 +11,23 @@ The three types of releases have the following meaning:
 * Minor: Adds new API (for software) or content (for documents), but remains compatible to the last minor release.
 * Major: Changes existing API (for software) or content (for documents) and is not compatible with the previous major release
 
+Versions should only be increased once in preparation of a release according to the versioning scheme. Versions should not be increased during on-going work. Git will do the versioning during this period.
+
 Only graduated projects are allowed to do releases starting with a "1" or higher.
 
-# Process
-Versions should only be increased once in preparation of a release according to the versioning scheme. As
+# Files
+
+There should be always a file in the repository for the last version of on-going work. Version numbers should not be reflected in file names, only within the file of an artifact.
+
+Once a release is done, the latest state of this file can be copied to another location (folder) to make it available for download. These copies are not changed anymore and can include the version number in the file name.
+
+# Git Support
+
+The last commit of a document before the release should be tagged, e.g. "Release 1.1 of document xy"
+A released document should contain the name of the tag. This allows to re-created the latest state of the document based on a certain release, e.g. for branching from it.
+
+# Example Process
+
+ As
 
 # 
