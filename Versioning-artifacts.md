@@ -27,7 +27,18 @@ The last commit of a document before the release should be tagged, e.g. "Release
 A released document should contain the name of the tag. This allows to re-created the latest state of the document based on a certain release, e.g. for branching from it.
 
 # Example Process
+This section describes an example for the versioning process based on a document
 
- As
-
+1. Creation of a new document
+A new document is created: 
+2. Work on the document
+3. Release first version 0.1.0
+4. Recieve Feedback
+5. Plan the next release
+6. Work on the document
+7. Release version 0.1.1
+8. Receive feedback
+9. Plan next release
+10. Re-Plan next release
+11. Release version 0.2.0
 # 
