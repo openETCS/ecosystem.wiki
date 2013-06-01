@@ -30,16 +30,36 @@ A released document should contain the name of the tag. This allows to re-create
 This section describes an example for the versioning process based on a document
 
 1. Creation of a new document
+
 A new document is created
 
 Repository Structure:
-``/myDocument/myDocument.tex
-/myDocument/fileBelongingtoDocument.tex
 
+    /myDocument/myDocument.tex
+    /myDocument/fileBelongingtoDocument.tex
 
+Document Content:
 
+    Version: 0.1.0
+    First Chapter
 
 2. Work on the document
+
+Committers work continuously on the document and add content. The version number is not increased. After this perios, the document might look like this:
+
+Repository Structure:
+
+    /myDocument/myDocument.tex
+    /myDocument/fileBelongingtoDocument.tex
+
+Document Content:
+
+    Version: 0.1.0
+    First Chapter
+    some text
+    Second Chapter
+    some more text
+
 3. Release first version 0.1.0
 4. Recieve Feedback
 5. Plan the next release
