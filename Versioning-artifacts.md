@@ -30,7 +30,10 @@ A released document should contain the name of the tag. This allows to re-create
 This section describes an example for the versioning process based on a document
 
 1. Creation of a new document
-A new document is created: 
+A new document is created
+'Repository Structure:
+/myDocument/
+`
 2. Work on the document
 3. Release first version 0.1.0
 4. Recieve Feedback
