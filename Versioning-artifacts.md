@@ -32,11 +32,9 @@ This section describes an example for the versioning process based on a document
 1. Creation of a new document
 A new document is created
 
-`Repository Structure:
-
-/myDocument/myDocument.tex
-
-/myDocument/fileBelongingtoDocument.tex
+>Repository Structure:
+>/myDocument/myDocument.tex
+>/myDocument/fileBelongingtoDocument.tex
 `
 
 
