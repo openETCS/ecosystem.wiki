@@ -60,6 +60,8 @@ Document Content:
     Second Chapter
     some more text
 
+## Publish a release candidate (RC1)
+
 ## Release first version 0.1.0
 Once the period of work is over, a release can be done to publish the results.
 4. Recieve Feedback
