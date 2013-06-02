@@ -29,7 +29,7 @@ A released document should contain the name of the tag. This allows to re-create
 # Example Process
 This section describes an example for the versioning process based on a document
 
-1. Creation of a new document
+## Creation of a new document
 
 A new document is created
 
@@ -43,9 +43,9 @@ Document Content:
     Version: 0.1.0
     First Chapter
 
-2. Work on the document
+## Work on the document
 
-Committers work continuously on the document and add content. The version number is not increased. After this perios, the document might look like this:
+Committers work continuously on the document and add content. The version number is not increased. After this period, the document might look like this:
 
 Repository Structure:
 
@@ -60,7 +60,8 @@ Document Content:
     Second Chapter
     some more text
 
-3. Release first version 0.1.0
+## Release first version 0.1.0
+Once the period of work is over, a release can be done to publish the results.
 4. Recieve Feedback
 5. Plan the next release
 6. Work on the document
