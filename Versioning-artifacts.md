@@ -11,6 +11,11 @@ The three types of releases have the following meaning:
 * Minor: Adds new API (for software) or content (for documents), but remains compatible to the last minor release.
 * Major: Changes existing API (for software) or content (for documents) and is not compatible with the previous major release
 
+After the three numbers, a qualifier can be added to specify the state of an artifact, e.g.:
+
+* 1.2.1.M1: The first milestone on the road to release 1.2.1
+* 1.0.0.RC1: The first release candidate for release 1.0.0
+
 Versions should only be increased once in preparation of a release according to the versioning scheme. Versions should not be increased during on-going work. Git will do the versioning during this period.
 
 Only graduated projects are allowed to do releases starting with a "1" or higher.
