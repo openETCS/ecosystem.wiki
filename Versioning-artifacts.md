@@ -11,8 +11,9 @@ The three types of releases have the following meaning:
 * Minor: Adds new API (for software) or content (for documents), but remains compatible to the last minor release.
 * Major: Changes existing API (for software) or content (for documents) and is not compatible with the previous major release
 
-After the three numbers, a qualifier can be added to specify the state of an artifact, e.g.:
+After the three numbers, a qualifier can be added to specify the state of an artifact:
 
+* 0.1.0.draft: The ongoing development, which leads to the release 0.1.0
 * 1.2.1.M1: The first milestone on the road to release 1.2.1
 * 1.0.0.RC1: The first release candidate for release 1.0.0
 
@@ -45,7 +46,7 @@ Repository Structure:
 
 Document Content:
 
-    Version: 0.1.0
+    Version: 0.1.0.draft
     First Chapter
 
 ## Work on the document
@@ -59,7 +60,7 @@ Repository Structure:
 
 Document Content:
 
-    Version: 0.1.0
+    Version: 0.1.0.draft
     First Chapter
     some text
     Second Chapter
@@ -67,14 +68,55 @@ Document Content:
 
 ## Publish a release candidate (RC1)
 
+Committers want to get a review. Therefore they publish a release candidate RC1. The update the version in the document and create a tag in git for this commit. For conveniance, the create a downloadable artifact for reviewers:
+
+Repository Structure:
+
+    /myDocument/myDocument.tex
+    /myDocument/fileBelongingtoDocument.tex
+    /myDocument/releases/myDocument-0.1.0.RC1.pdf
+
+Document Content:
+
+    Version: 0.1.0.RC1
+    Git Tag: myDocument-0.1.0.RC1
+    First Chapter
+    some text
+    Second Chapter
+    some more text
+
+After recieveing feedback from the reviewers, another release candidate can be published, until the reviewers are satisfied.
+
 ## Release first version 0.1.0
-Once the period of work is over, a release can be done to publish the results.
-4. Recieve Feedback
-5. Plan the next release
-6. Work on the document
-7. Release version 0.1.1
-8. Receive feedback
-9. Plan next release
-10. Re-Plan next release
-11. Release version 0.2.0
-# 
+Once a release candidate is accepted, a release can be done to publish the results. Again the version number is updated in the document, a git tag is created and the results are published for direct download.
+
+
+    /myDocument/myDocument.tex
+    /myDocument/fileBelongingtoDocument.tex
+    /myDocument/releases/myDocument-0.1.0.RC1.pdf
+    /myDocument/releases/myDocument-0.1.0.RC2.pdf
+    /myDocument/releases/myDocument-0.1.0.pdf
+
+Document Content:
+
+    Version: 0.1.0
+    Git Tag: myDocument-0.1.0
+    First Chapter with some changes from review
+    some text
+    Second Chapter
+    some more text
+
+
+## The next release
+Once a release is done, the next release is planed and the version number of the document is already increased. This does not affect published releases. Depending on the goal of the release, the version number is increased at least in the "service digit". If there are more fundamental changes during the work period, the version number needs to be adapted again.
+
+## Folder structure
+If there are many releases and release candidates, the published results should be ordered:
+
+    /myDocument/myDocument.tex
+    /myDocument/fileBelongingtoDocument.tex
+    /myDocument/releases/0.1.0/myDocument-0.1.0.RC1.pdf
+    /myDocument/releases/0.1.0/myDocument-0.1.0.RC2.pdf
+    /myDocument/releases/0.1.0/myDocument-0.1.0.pdf
+    /myDocument/releases/latest/myDocument-0.2.0.RC1.pdf
+    /myDocument/releases/latest/myDocument-0.2.0.pdf
