@@ -1,6 +1,8 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
+[WP6: Project Glossary proposal] (https://github.com/openETCS/management/issues/23)
+
 ## Accepted Proposals
 
 [WP1: governance project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
