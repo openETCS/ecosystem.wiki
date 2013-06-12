@@ -1,3 +1,8 @@
+# How to subscribe/unsubscribe
+
+To subscribe to a list, send an email to: LISTNAME+subscribe@openetcs.org
+
+
 <html>
 
 <head>
