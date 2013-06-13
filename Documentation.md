@@ -1,7 +1,7 @@
 This document describes the openETCS development process and provides links to related guidelines:
 * [openECTS Development Process](openETCS-Development-Process)
 * [Contribution Guidelines](Contribution-Guidelines)
-* [Committer Election Guideline](Committer-Election-Guideline)
+* [Committer Election Guideline](https://github.com/openETCS/governance/wiki/Committer-Election-Guideline)
 * [How to use the openETCS LaTeX template](LatexHowto)
 * [To to use pull requests](Howto to do pull requests)
 * [How to create forks](Fork-tutorial)
