@@ -777,6 +777,43 @@ ul
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'><o:p></o:p></span></b></p>
   </td>
  </tr>
+
+ <tr style='mso-yfti-irow:20;mso-yfti-lastrow:yes'>
+  <td width=332 style='width:248.75pt;border:solid #CCCCCC 1.0pt;border-top:
+  none;padding:3.6pt 6.0pt 3.6pt 6.0pt'>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'><a
+  href="https://www.google.com/a/cpanel/openetcs.org/Group?groupId=methodology-report@openetcs.org"><span
+  class=SpellE>MethodologyReport</span>&nbsp;</a></span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><span
+  class=u><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
+  color:#888888'>methodology-report@openetcs.org</span></span><o:p></o:p></p>
+  </td>
+  <td width=581 style='width:435.5pt;border-top:none;border-left:none;
+  border-bottom:solid #CCCCCC 1.0pt;border-right:solid #CCCCCC 1.0pt;
+  padding:3.6pt 6.0pt 3.6pt 6.0pt'>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Custom:</span></b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'> The
+  [Task 2.1.1: Methodology Report] project is a proposed open source project
+  under the [Requirements for Open Proof] Container Project (WP2).</span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
+  be Member<span class=GramE>?:</span></span></b><span style='font-size:10.0pt;
+  font-family:"Arial","sans-serif";color:black'> All openETCS@ITEA2 partners
+  and associates after sending a subscription mail without approval and anyone
+  else after approval.</span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
+  send mail<span class=GramE>?:</span></span></b><span style='font-size:10.0pt;
+  font-family:"Arial","sans-serif";color:black'>&nbsp;&nbsp; All mailing list
+  members. </span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<br>
+  </span></b><span class=MsoHyperlink><a
+  href="https://groups.google.com/a/openetcs.org/forum/?fromgroups#!forum/methodology-report">https://groups.google.com/a/openetcs.org/forum/?fromgroups#!forum/methodology-report</a></span><o:p></o:p></p>
+  </td>
+ </tr>
 </table>
 
 <p class=MsoNormal>&nbsp;</p>
