@@ -794,9 +794,8 @@ ul
   padding:3.6pt 6.0pt 3.6pt 6.0pt'>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Custom:</span></b><span
-  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'> The
-  [Task 2.1.1: Methodology Report] project is a proposed open source project
-  under the [Requirements for Open Proof] Container Project (WP2).</span><o:p></o:p></p>
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'> Forum for communicating within the
+  [Task 2.1.1: Methodology Report] project .</span><o:p></o:p></p>
   <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
   style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
   be Member<span class=GramE>?:</span></span></b><span style='font-size:10.0pt;
