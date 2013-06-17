@@ -4,7 +4,7 @@ System.
 
 Web address: http://git-scm.com/
 ### Learn Git
-* [Git and GitHub Version Control Tutorial on YouTube](http://www.youtube.com/watch?v=mYjZtU1-u9Y)
+* [Git and GitHub Version Control Tutorial (video on YouTube)](http://www.youtube.com/watch?v=mYjZtU1-u9Y)
 * [Got 15 minutes and want to learn Git?](http://try.github.io)
 
 ***
@@ -21,3 +21,6 @@ SmartGit/Hg is free to use for openETCS project.
 For a license please write to helpdesk(a)openETCS.org
 
 Web address: http://www.syntevo.com/smartgithg/
+### Learn smartGit
+* [Getting Started with SmartGit(video on YouTube)](http://www.youtube.com/watch?v=0FXAcfUqgJc)
+* [Adding and Committing with SmartGit (video on YouTube)](http://www.youtube.com/watch?v=f4OshT2VrnY)
