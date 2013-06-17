@@ -736,6 +736,47 @@ ul
   href="https://groups.google.com/a/openetcs.org/forum/?fromgroups#!forum/wp6">https://groups.google.com/a/openetcs.org/forum/?fromgroups#!forum/wp6</a></p>
   </td>
  </tr>
+<tr style='mso-yfti-irow:19'>
+  <td width=332 style='width:248.75pt;border:solid #CCCCCC 1.0pt;border-top:
+  none;padding:3.6pt 6.0pt 3.6pt 6.0pt'>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'><a
+  href="https://www.google.com/a/cpanel/openetcs.org/Group?groupId=wp7@openetcs.org">Work
+  Package 7&nbsp;<o:p></o:p></a></span></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><span
+  class=MsoHyperlink><a
+  href="https://www.google.com/a/cpanel/openetcs.org/Group?groupId=wp7@openetcs.org">is
+  identical to former Work Package 3a</a></span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Wp7</span><span
+  class=u><span style='font-size:10.0pt;font-family:"Arial","sans-serif";
+  color:#888888'>@openetcs.org</span></span><o:p></o:p></p>
+  </td>
+  <td width=581 style='width:435.5pt;border-top:none;border-left:none;
+  border-bottom:solid #CCCCCC 1.0pt;border-right:solid #CCCCCC 1.0pt;
+  padding:3.6pt 6.0pt 3.6pt 6.0pt'>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Custom:</span></b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'> Forum
+  for communicating within work package 7 </span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
+  be Member<span class=GramE>?:</span></span></b><span style='font-size:10.0pt;
+  font-family:"Arial","sans-serif";color:black'> All openETCS@ITEA2 partners and
+  associates after sending a subscription mail without approval and anyone else
+  after approval.</span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Who can
+  send mail<span class=GramE>?:</span></span></b><span style='font-size:10.0pt;
+  font-family:"Arial","sans-serif";color:black'>&nbsp;&nbsp;All mailing list
+  members. </span><o:p></o:p></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'>Postings:<o:p></o:p></span></b></p>
+  <p class=MsoNormal style='margin-bottom:6.0pt;line-height:normal'><a
+  href="https://groups.google.com/a/openetcs.org/forum/#!forum/wp7">https://groups.google.com/a/openetcs.org/forum/#!forum/wp7</a><b><span
+  style='font-size:10.0pt;font-family:"Arial","sans-serif";color:black'><o:p></o:p></span></b></p>
+  </td>
+ </tr>
 </table>
 
 <p class=MsoNormal>&nbsp;</p>
