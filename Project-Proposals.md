@@ -1,7 +1,7 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
 ## Open Proposals
 
-[WP6: Project Glossary proposal] (https://github.com/openETCS/management/issues/23)
+[WP6: Project Dissemination-Management proposal] (https://github.com/openETCS/Dissemination/issues/4)
 
 ## Accepted Proposals
 
@@ -24,5 +24,7 @@ To submit a project proposal, please follow [these guidelines](Project-Proposal-
 [WP3a: ERTMSFormalSpecs Project proposal](https://github.com/openETCS/ecosystem/wiki/ERTMSFormalSpecs-Project-proposal)
 
 [WP1: Sub- System Requirements Specification (SRSS) proposal] (https://gist.github.com/BerndHekele/5b9bbaf71d69ebe1cb55)
+
+[WP6: Project Glossary proposal] (https://github.com/openETCS/management/issues/23)
 
 ## Declined Proposals
