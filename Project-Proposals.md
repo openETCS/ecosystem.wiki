@@ -1,4 +1,6 @@
 To submit a project proposal, please follow [these guidelines](Project-Proposal-Guidelines)
+You can find the template for a new project proposal [here](https://github.com/openETCS/ecosystem/blob/master/Project-Proposal-Template.md).
+
 ## Open Proposals
 
 ## Accepted Proposals
