@@ -6,3 +6,9 @@ The openETCS toolchain consist of several components, which are are provided by 
 
 ## Reporting
 The first step is to identify the right place to report an issue. This should be done by browsing the [feature overview](https://github.com/openETCS/toolchain/wiki/Feature%20Overview). In case the issue belongs to an existing feature, the issue should be created in the repository specified in the feature overview. This is also the case for enhancements of existing features. If it is unclear, where an issue should be reported, use the toolchain issue tracker. Please use the labels "Bug Report" or "Feature Request" in this case.
+
+## Promoting your issue
+
+## Writing good bug reports
+
+## Moving issues
