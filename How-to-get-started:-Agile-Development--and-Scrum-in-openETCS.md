@@ -18,7 +18,7 @@ We made some experiences with this procedure in WP4s V&V first phase. Have a loo
 Advantage of the use of the issue tracker is the strong linkage to our artefacts in Github.
 
 * You will find our workspace at: https://openetcs.atlassian.net/
-You can find some training material here: * https://confluence.atlassian.com/display/AGILE/JIRA+Agile+Documentation
+* You can find some training material here: https://confluence.atlassian.com/display/AGILE/JIRA+Agile+Documentation
 * And there is more on Youtube.
 
 ## Conclusion
