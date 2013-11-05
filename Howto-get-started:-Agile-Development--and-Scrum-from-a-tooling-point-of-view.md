@@ -17,10 +17,13 @@ We made some experiences with this procedure in WP4s V&V first phase. Have a loo
 
 Advantage of the use of the issue tracker is the strong linkage to our artefacts in Github.
 
+* You will find our workspace at: https://openetcs.atlassian.net/
+You can find some training material here: * https://confluence.atlassian.com/display/AGILE/JIRA+Agile+Documentation
+* And there is more on Youtube.
+
 ## Conclusion
 I cannot give a general recommendation for wich way to use. Details need to be discussed based on the set-up of your teams and your experiences.
 
 The use of Jira needs some effort and some time for preparation. But it will be easier to get transparency on the results and the progress. But, your teams need to be open to get a little bit more of yet another  training.
 
 **You are interested? Give me a call.**
-
