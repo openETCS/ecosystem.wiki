@@ -4,6 +4,7 @@ The goal of the openETCS ecosystem project is to provide the development process
 * [Project Proposals](wiki/Project-Proposals)
 * [Documentation](wiki/Documentation)
 + [How to Review a Document] (https://github.com/openETCS/governance/blob/master/Review%20Process/Quick%20guide_Review%20process.pdf)
+* [How to get started: Agile Development and Scrum](https://github.com/openETCS/ecosystem/wiki/How-to-get-started:-Agile-Development--and-Scrum-in-openETCS)
 * [Report a Bug or Issue](issues)
 * [Getting started](wiki/Gettingstarted)
 * [Downloads](downloads)
