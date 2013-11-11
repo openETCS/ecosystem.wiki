@@ -3,11 +3,8 @@ You can find the template for a new project proposal [here](https://github.com/o
 
 ## Open Proposals
 
-[WP2-3-4: Data Dictionary] {https://github.com/openETCS/ecosystem/wiki/Project-Proposal-DataDictionary}
 
 ## Accepted Proposals
-
-[WP3: Data Dictionary] {https://github.com/openETCS/ecosystem/wiki/Project-Proposal-DataDictionary}
 
 [WP1: governance project proposal] (https://gist.github.com/BerndHekele/ec4ec34a1dac9278b9f2)
 
@@ -32,5 +29,7 @@ You can find the template for a new project proposal [here](https://github.com/o
 [WP6: Project Glossary proposal] (https://github.com/openETCS/management/issues/23)
 
 [WP6: Project Dissemination-Management proposal] (https://github.com/openETCS/Dissemination/issues/4)
+
+[WP3: Data Dictionary] {https://github.com/openETCS/ecosystem/wiki/Project-Proposal-DataDictionary}
 
 ## Declined Proposals
