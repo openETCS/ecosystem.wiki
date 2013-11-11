@@ -30,6 +30,6 @@ You can find the template for a new project proposal [here](https://github.com/o
 
 [WP6: Project Dissemination-Management proposal] (https://github.com/openETCS/Dissemination/issues/4)
 
-[WP3: Data Dictionary] {https://github.com/openETCS/ecosystem/wiki/Project-Proposal-DataDictionary}
+[WP3: Data Dictionary] (https://github.com/openETCS/ecosystem/wiki/Project-Proposal-DataDictionary)
 
 ## Declined Proposals
