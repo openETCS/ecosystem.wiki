@@ -1,0 +1,14 @@
+## Milestone Release
+Milestone releases do not increase the version number, they are identified by their qualifier
+- [ ] Enter milestone qualifier
+- [ ] Trigger a new build
+- [ ] Perform all manual tests (TODO for every project: Create a list of manual tests)
+- [ ] Test the installer (i.e. a fresh install succeeds)
+- [ ] Test the updater (i.e. an update succeeds)
+- [ ] Clean up the issue tracker: roll all unresolved issues in the next sprint
+- [ ] Close the milestone.
+- [ ] Publish release notes: These should contain the relevant commits, as well as the list of issues resolved in the sprint.
+- [ ] Upload the milestone build
+- [ ] Link the latest build artefacts on the respective download page
+- [ ] Announce release
+- [ ] Update this list by new discovered steps
