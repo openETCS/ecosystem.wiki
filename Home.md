@@ -10,3 +10,4 @@ The goal of the openETCS ecosystem project is to provide the development process
 * [Downloads](downloads)
 * [Project Plan](wiki/Project-Plan)
 * [English German French](wiki/English---German---French)
+* [Release Checklist](wiki/Release-Checklist)
