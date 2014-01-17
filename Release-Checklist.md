@@ -12,3 +12,4 @@ Milestone releases do not increase the version number, they are identified by th
 - [ ] Link the latest build artefacts on the respective download page
 - [ ] Announce release
 - [ ] Update this list by new discovered steps
+- [ ] Copy this content as an issues to the next milestone
