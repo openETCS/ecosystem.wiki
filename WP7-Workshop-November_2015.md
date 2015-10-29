@@ -15,3 +15,10 @@ For the presentation, I would like to have one slide for every relevant backlog 
   * US-Traceability (Raphael)
   * US-Scade-to-Open (Silvano)
   * US-Model-Validation (Alexander)
+  * US-SysML-to-Scade  (Alexander)
+  * US-SysML-to-B (David)
+  * US-Subset-openETCS-Translation (Moritz/Michael)
+  * US-Test-Plan (Izaskun)
+  * US-Qualification-Plan (Izaskun)
+  * US-Model-Building-CI (Michael)
+  
