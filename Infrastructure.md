@@ -4,3 +4,7 @@ The project lead can apply for the creation of a new mailing list to the ecosyst
 ## Git Repository
 
 All artefacts of the project are under version control via git, and hosted on gitHub.  The top level project at gitHub is https://github.com/openETCS
+
+## Further Information
+
+Each workpackage is responsible for its own infrastructure.  The first point of information is the repository's top level wiki page.  Further, repositories should make extensive use of README.md files, which are automatically picked up by gitHub and displayed below the repository browser.
