@@ -14,3 +14,4 @@ The goal of the openETCS ecosystem project is to provide the development process
 * [English German French](wiki/English---German---French)
 * [Release Checklist](wiki/Release-Checklist)
 * [Committer Agreement](/ecosystem/raw/master/openETCS-agreement-templates/20130801_openETCS_ICA_v01.pdf)
+* [IP Policy](/wiki/IP-Policy)
